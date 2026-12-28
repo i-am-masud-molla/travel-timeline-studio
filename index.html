@@ -1,0 +1,3107 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travel Timeline Studio Ultra -- 9:16 Internal MP4 Satellite Reel Maker</title>
+
+  <!-- GitHub Pages / PWA & Mobile Metadata -->
+  <meta name="theme-color" content="#f8fafc" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Travel Timeline Studio" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2338bdf8'/%3E%3Cstop offset='50%25' stop-color='%236366f1'/%3E%3Cstop offset='100%25' stop-color='%23d946ef'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M16 44 C24 22, 40 42, 48 20' fill='none' stroke='%23ffffff' stroke-width='4.5' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='44' r='4.5' fill='%23ffffff'/%3E%3Ccircle cx='48' cy='20' r='5' fill='%2322d3ee' stroke='%23ffffff' stroke-width='2'/%3E%3C/svg%3E" />
+
+  <!-- Preconnect to Map Tile CDNs, Fonts & Muxer CDN for Fastest GitHub Pages Loading -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://server.arcgisonline.com" crossorigin />
+  <link rel="preconnect" href="https://a.basemaps.cartocdn.com" crossorigin />
+  <link rel="preconnect" href="https://b.basemaps.cartocdn.com" crossorigin />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="dns-prefetch" href="https://router.project-osrm.org" />
+  <link rel="dns-prefetch" href="https://api.bigdatacloud.net" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    .font-display { font-family: 'Plus Jakarta Sans', 'Inter', sans-serif; }
+    .font-mono { font-family: 'JetBrains Mono', monospace; }
+
+    /* Sleek scrollbars */
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.4); border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(100, 116, 139, 0.65); }
+
+    /* Premium Glassmorphism Panels */
+    .glass-panel {
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      box-shadow: 0 10px 30px -12px rgba(15, 23, 42, 0.08);
+    }
+    .dark .glass-panel {
+      background: rgba(10, 16, 30, 0.80);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      box-shadow: 0 18px 40px -15px rgba(0, 0, 0, 0.45);
+    }
+
+    /* Ambient Studio Background (Crisp Pastel Light Mode Default + Deep Neon Dark Mode) */
+    @keyframes ambientShift {
+      0%, 100% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+    }
+    .studio-bg {
+      background-image:
+        radial-gradient(at 8% 10%, rgba(56, 189, 248, 0.18) 0px, transparent 50%),
+        radial-gradient(at 92% 12%, rgba(168, 85, 247, 0.14) 0px, transparent 50%),
+        radial-gradient(at 52% 94%, rgba(244, 114, 182, 0.12) 0px, transparent 52%);
+      background-size: 145% 145%;
+      animation: ambientShift 22s ease-in-out infinite;
+    }
+    .dark .studio-bg {
+      background-image:
+        radial-gradient(at 8% 10%, rgba(14, 165, 233, 0.22) 0px, transparent 48%),
+        radial-gradient(at 92% 14%, rgba(139, 92, 246, 0.22) 0px, transparent 48%),
+        radial-gradient(at 52% 94%, rgba(236, 72, 153, 0.16) 0px, transparent 50%);
+    }
+
+    /* Smooth Tab & Card Entrance Animations */
+    @keyframes tabFadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .tab-panel:not(.hidden) {
+      animation: tabFadeIn 0.26s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    #postUploadSteps:not(.hidden) {
+      animation: tabFadeIn 0.3s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    @keyframes floatPopIn {
+      from { opacity: 0; transform: translateY(14px) scale(0.96); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    #renderOverlay:not(.hidden) {
+      animation: floatPopIn 0.28s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    /* Subtle Shimmer Effect on Primary Export Button */
+    @keyframes btnShimmer {
+      0% { transform: translateX(-120%) skewX(-18deg); }
+      100% { transform: translateX(260%) skewX(-18deg); }
+    }
+    .btn-shimmer {
+      position: relative;
+      overflow: hidden;
+    }
+    .btn-shimmer::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      width: 45%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.24), transparent);
+      transform: translateX(-120%) skewX(-18deg);
+      animation: btnShimmer 3.6s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    /* Interactive Card Lift */
+    .studio-card {
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+    .studio-card:hover {
+      border-color: rgba(56, 189, 248, 0.35);
+    }
+
+    input[type="range"] { accent-color: #0ea5e9; }
+    .dark input[type="range"] { accent-color: #38bdf8; }
+
+    .tab-btn[aria-selected="true"] {
+      background: linear-gradient(135deg, rgba(14, 165, 233, 0.18), rgba(139, 92, 246, 0.16));
+      color: #0284c7;
+      border-color: rgba(14, 165, 233, 0.45);
+      box-shadow: 0 2px 8px -2px rgba(14, 165, 233, 0.2);
+    }
+    .dark .tab-btn[aria-selected="true"] {
+      color: #7dd3fc;
+      border-color: rgba(56, 189, 248, 0.45);
+    }
+
+    .mobile-nav-btn[aria-selected="true"] {
+      color: #0284c7;
+      background: rgba(14, 165, 233, 0.14);
+    }
+    .dark .mobile-nav-btn[aria-selected="true"] {
+      color: #7dd3fc;
+      background: rgba(56, 189, 248, 0.16);
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-slate-50 dark:bg-[#050812] text-slate-900 dark:text-slate-100 studio-bg transition-colors duration-300 selection:bg-sky-500/30">
+
+  <!-- Toast Notification Stack -->
+  <div id="toastContainer" class="fixed top-4 right-4 z-50 flex flex-col gap-2 max-w-sm w-full pointer-events-none px-4 sm:px-0"></div>
+
+  <!-- Always-Visible Floating Render & Download Progress Card (Visible Even When Preview Is Hidden) -->
+  <div id="renderOverlay" class="hidden fixed bottom-20 lg:bottom-6 left-4 right-4 sm:left-auto sm:right-6 sm:w-96 z-50 glass-panel rounded-2xl p-4 shadow-2xl shadow-sky-950/25 border border-sky-500/40">
+    <div class="flex items-start gap-3">
+      <div class="w-9 h-9 rounded-full border-2 border-sky-500 border-t-transparent animate-spin shrink-0 mt-0.5"></div>
+      <div class="flex-1 min-w-0">
+        <div class="flex items-center justify-between gap-2">
+          <p id="renderTitle" class="text-xs sm:text-sm font-extrabold text-slate-900 dark:text-white truncate">Preloading Satellite Tiles...</p>
+          <button id="cancelRenderBtn" type="button"
+            class="px-2.5 py-1 rounded-lg text-[11px] font-bold bg-rose-500/15 hover:bg-rose-500/30 text-rose-600 dark:text-rose-200 border border-rose-500/35 transition shrink-0">
+            Stop
+          </button>
+        </div>
+        <p id="renderDetail" class="text-[11px] text-slate-600 dark:text-slate-300 mt-0.5 font-mono">0 / 0</p>
+        <div class="w-full h-2 rounded-full bg-slate-200 dark:bg-white/15 mt-2 overflow-hidden">
+          <div id="renderBar" class="h-full bg-gradient-to-r from-sky-500 via-indigo-500 to-fuchsia-500 w-0 transition-all duration-100"></div>
+        </div>
+        <p id="renderEta" class="text-[11px] text-slate-500 dark:text-slate-400 mt-1.5 font-mono truncate"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Top Navigation Bar -->
+  <header class="sticky top-0 z-30 glass-panel border-b border-slate-200/80 dark:border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-sky-400 via-indigo-500 to-fuchsia-500 flex items-center justify-center shadow-lg shadow-sky-500/25 text-white shrink-0">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7" />
+          </svg>
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <h1 class="font-display text-base sm:text-lg font-extrabold tracking-tight bg-gradient-to-r from-sky-600 via-indigo-600 to-fuchsia-600 dark:from-sky-400 dark:via-indigo-400 dark:to-fuchsia-400 bg-clip-text text-transparent">
+              Travel Timeline Studio
+            </h1>
+            <span class="px-1.5 py-0.5 text-[10px] font-extrabold uppercase tracking-wider rounded-md bg-gradient-to-r from-fuchsia-500 to-sky-500 text-white shadow-sm">ULTRA</span>
+          </div>
+          <p class="text-xs text-slate-500 dark:text-slate-400 hidden sm:block">
+            Turn Google Maps Timeline into Cinematic 9:16 Satellite Reels · Internal MP4 Renderer
+          </p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 sm:gap-2.5">
+        <!-- Privacy Badge -->
+        <div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25">
+          <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+          </svg>
+          <span class="hidden xl:inline">100% Local Processing -- Your Timeline.json stays on your device</span>
+          <span class="xl:hidden">100% Local</span>
+        </div>
+
+        <!-- Desktop Header Quick-Jump Help & About -->
+        <button type="button" data-jump-tab="help"
+          class="hidden lg:inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-bold glass-panel hover:bg-sky-500/15 hover:text-sky-600 dark:hover:text-sky-400 hover:-translate-y-0.5 transition">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          Export Guide
+        </button>
+        <button type="button" data-jump-tab="about"
+          class="hidden lg:inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-bold glass-panel hover:bg-fuchsia-500/15 hover:text-fuchsia-600 dark:hover:text-fuchsia-400 hover:-translate-y-0.5 transition">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          About &amp; Credits
+        </button>
+
+        <!-- Dark/Light Toggle -->
+        <button id="themeToggle" type="button" aria-label="Toggle theme" title="Switch Dark / Light Theme"
+          class="p-2.5 rounded-xl glass-panel hover:bg-slate-200/70 dark:hover:bg-slate-800/80 hover:-translate-y-0.5 transition text-slate-700 dark:text-slate-200">
+          <svg class="w-4 h-4 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+          </svg>
+          <svg class="w-4 h-4 block dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main 2-Column Studio Workspace -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 py-5 lg:py-6 pb-24 lg:pb-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+      <!-- LEFT STAGE: 9:16 Live Preview & Transport (Sticky on Desktop, Compact & Collapsible on Mobile) -->
+      <section class="lg:col-span-5 xl:col-span-5 lg:sticky lg:top-20 flex flex-col items-center">
+        <div class="w-full max-w-md glass-panel rounded-3xl p-3.5 sm:p-5 shadow-2xl shadow-slate-900/10">
+
+          <!-- Stage Header -->
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <div class="flex items-center gap-2">
+              <span class="inline-flex h-2.5 w-2.5 rounded-full bg-emerald-500 shadow-[0_0_8px_#10b981] animate-pulse"></span>
+              <span class="text-xs font-bold text-slate-700 dark:text-slate-300">9:16 Live Stage</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span id="engineBadge" class="text-[11px] font-mono px-2.5 py-0.5 rounded-full bg-sky-500/15 text-sky-700 dark:text-sky-300 border border-sky-500/25">
+                WebCodecs MP4 Ready
+              </span>
+              <!-- Mobile-Only Hide/Show Preview Toggle -->
+              <button id="mobilePreviewToggle" type="button"
+                class="lg:hidden px-2.5 py-1 rounded-lg text-[11px] font-bold bg-slate-200/80 dark:bg-slate-800 text-slate-700 dark:text-slate-200 transition">
+                Hide Stage
+              </button>
+            </div>
+          </div>
+
+          <!-- Mobile-Only Mini Transport Bar (Shown when Preview is Collapsed) -->
+          <div id="mobileMiniBar" class="hidden lg:hidden flex items-center justify-between gap-3 p-2.5 rounded-2xl bg-slate-200/70 dark:bg-slate-900/70 border border-slate-300/60 dark:border-slate-800">
+            <button id="mobileMiniPlayBtn" type="button"
+              class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-900 dark:bg-white text-white dark:text-slate-900 active:scale-95 transition">
+              <span id="mobileMiniPlayLabel">Play</span>
+            </button>
+            <div class="flex-1 flex items-center justify-end gap-2 font-mono text-xs">
+              <span id="mobileMiniTime" class="text-slate-500 dark:text-slate-400">00:00</span>
+              <span id="mobileMiniPct" class="font-bold text-sky-600 dark:text-sky-400">0%</span>
+            </div>
+          </div>
+
+          <!-- Full Stage Body -->
+          <div id="stageBody">
+            <!-- 9:16 Phone Canvas Frame (Compact on Mobile, Full Size on Desktop) -->
+            <div class="relative mx-auto w-full max-w-[240px] sm:max-w-[320px] lg:max-w-[360px] aspect-[9/16] rounded-[24px] sm:rounded-[28px] overflow-hidden bg-slate-950 ring-4 ring-slate-900/10 dark:ring-white/10 shadow-2xl">
+              <canvas id="mapCanvas" width="720" height="1280" class="w-full h-full block"></canvas>
+            </div>
+
+            <!-- Timeline Scrubber -->
+            <div class="mt-3.5 sm:mt-4 space-y-1.5">
+              <div class="flex items-center justify-between text-xs font-mono text-slate-500 dark:text-slate-400 tabular-nums">
+                <span id="timeCurrent">00:00</span>
+                <span id="progressPct" class="font-bold text-sky-600 dark:text-sky-400">0%</span>
+                <span id="timeTotal">00:28</span>
+              </div>
+              <input id="scrubber" type="range" min="0" max="1000" value="0" class="w-full cursor-pointer" />
+            </div>
+
+            <!-- Transport Controls -->
+            <div class="mt-3 flex items-center justify-center gap-2.5">
+              <button id="restartBtn" type="button" title="Restart Reel from Beginning (R)"
+                class="p-3 rounded-xl bg-slate-200/80 dark:bg-slate-800/90 hover:bg-slate-300 dark:hover:bg-slate-700 transition active:scale-95">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+                </svg>
+              </button>
+
+              <button id="playPauseBtn" type="button" title="Play / Pause Reel Preview (Space)"
+                class="flex-1 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-bold text-sm bg-slate-900 dark:bg-white text-white dark:text-slate-900 hover:opacity-90 hover:-translate-y-0.5 transition shadow-lg active:scale-[0.98]">
+                <svg id="playIcon" class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                <svg id="pauseIcon" class="w-5 h-5 hidden" fill="currentColor" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+                <span id="playPauseLabel">Play Reel Preview</span>
+              </button>
+
+              <button id="snapshotBtn" type="button" title="Save Current Frame as 9:16 PNG Image"
+                class="p-3 rounded-xl bg-slate-200/80 dark:bg-slate-800/90 hover:bg-slate-300 dark:hover:bg-slate-700 transition active:scale-95">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+              </button>
+            </div>
+
+            <!-- Desktop Keyboard Shortcuts Hint -->
+            <p class="hidden lg:block text-[11px] text-center text-slate-400 mt-3 font-mono">
+              Keyboard: Space = Play/Pause · R = Restart · Drag slider to scrub
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- RIGHT COLUMN: 5-Tab Studio Deck -->
+      <section class="lg:col-span-7 xl:col-span-7 glass-panel rounded-3xl p-4 sm:p-5 shadow-2xl shadow-slate-900/10">
+
+        <!-- Desktop 5-Tab Bar (Hidden on Mobile, Replaced by Fixed Bottom Nav) -->
+        <div role="tablist" class="hidden lg:grid grid-cols-5 gap-1.5 p-1 rounded-2xl bg-slate-200/70 dark:bg-slate-900/80 mb-5">
+          <button type="button" role="tab" data-tab="data" aria-selected="true"
+            class="tab-btn px-2 py-2.5 rounded-xl text-xs font-bold border border-transparent transition text-slate-600 dark:text-slate-300">
+            1. Upload Data
+          </button>
+          <button type="button" role="tab" data-tab="verify" aria-selected="false"
+            class="tab-btn px-2 py-2.5 rounded-xl text-xs font-bold border border-transparent transition text-slate-600 dark:text-slate-300">
+            2. Edit Trips
+          </button>
+          <button type="button" role="tab" data-tab="export" aria-selected="false"
+            class="tab-btn px-2 py-2.5 rounded-xl text-xs font-bold border border-transparent transition text-slate-600 dark:text-slate-300">
+            3. Style &amp; MP4
+          </button>
+          <button type="button" role="tab" data-tab="help" aria-selected="false"
+            class="tab-btn px-2 py-2.5 rounded-xl text-xs font-bold border border-transparent transition text-slate-600 dark:text-slate-300">
+            4. How to Export
+          </button>
+          <button type="button" role="tab" data-tab="about" aria-selected="false"
+            class="tab-btn px-2 py-2.5 rounded-xl text-xs font-bold border border-transparent transition text-slate-600 dark:text-slate-300">
+            5. About &amp; Credits
+          </button>
+        </div>
+
+        <!-- TAB 1: DATA & ROUTES (Step-by-Step Upload Workflow) -->
+        <div id="tab-data" class="tab-panel space-y-4">
+          <!-- Step 1: Import Timeline.json -->
+          <div class="studio-card p-4 rounded-2xl bg-white/75 dark:bg-slate-900/50 border border-slate-200/90 dark:border-slate-800 space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <div>
+                <h2 class="text-xs font-extrabold uppercase tracking-wider text-slate-700 dark:text-slate-300">Step 1. Import Google Maps Timeline.json</h2>
+                <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">Upload your exported location history -- Steps 2 &amp; 3 and live route/city rendering will open automatically.</p>
+              </div>
+              <span id="fileStatusBadge" class="text-[11px] font-semibold px-2.5 py-1 rounded-full bg-sky-500/15 text-sky-700 dark:text-sky-300 shrink-0">
+                Demo 2026 Loaded
+              </span>
+            </div>
+
+            <div id="dropZone"
+              class="relative group border-2 border-dashed border-slate-300 dark:border-slate-700 hover:border-sky-500 dark:hover:border-sky-400 rounded-2xl p-6 text-center transition cursor-pointer bg-slate-50/80 dark:bg-slate-950/40">
+              <input id="fileInput" type="file" accept=".json,application/json" class="absolute inset-0 w-full h-full opacity-0 cursor-pointer" />
+              <div class="flex flex-col items-center gap-2 pointer-events-none">
+                <div class="w-11 h-11 rounded-2xl bg-sky-500/15 text-sky-600 dark:text-sky-400 flex items-center justify-center group-hover:scale-110 transition-transform duration-200">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12" />
+                  </svg>
+                </div>
+                <p class="text-sm font-bold text-slate-800 dark:text-slate-100">Drop <code class="text-sky-600 dark:text-sky-400">Timeline.json</code> or tap to browse</p>
+                <p class="text-xs text-slate-500 dark:text-slate-400">
+                  Supports Android/iOS <code>semanticSegments</code>, Takeout <code>locations</code> &amp; <code>timelineObjects</code>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Revealed Automatically After Uploading Timeline.json -->
+          <div id="postUploadSteps" class="hidden space-y-4">
+            <!-- Step 2: Year & Min Distance Filters + Privacy Trim -->
+            <div class="studio-card p-4 rounded-2xl bg-white/75 dark:bg-slate-900/50 border border-slate-200/90 dark:border-slate-800 space-y-3">
+              <div>
+                <h2 class="text-xs font-extrabold uppercase tracking-wider text-slate-700 dark:text-slate-300">Step 2. Year, Distance Filter &amp; Privacy</h2>
+                <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">Focus your reel on a specific year, hide tiny neighborhood hops, and protect your home address.</p>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div>
+                  <label for="yearSelect" class="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1.5">Filter Year</label>
+                  <select id="yearSelect"
+                    class="w-full px-3.5 py-2.5 rounded-xl text-sm bg-slate-50 dark:bg-slate-950/80 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-sky-500">
+                    <option value="2026">2026</option>
+                    <option value="ALL">All Years</option>
+                  </select>
+                </div>
+                <div>
+                  <div class="flex justify-between text-xs font-semibold mb-1.5">
+                    <span class="text-slate-600 dark:text-slate-300">Hide Trips Under</span>
+                    <span id="minDistVal" class="text-sky-600 dark:text-sky-400 font-mono font-bold">2 km</span>
+                  </div>
+                  <input id="minDistSlider" type="range" min="0" max="100" step="1" value="2" class="w-full cursor-pointer mt-1.5" />
+                </div>
+              </div>
+
+              <label class="flex items-center gap-3 p-3 rounded-xl bg-slate-50/90 dark:bg-slate-950/60 border border-slate-200 dark:border-slate-800 cursor-pointer select-none">
+                <input id="privacyTrimToggle" type="checkbox" class="w-4 h-4 rounded accent-sky-500" />
+                <div>
+                  <p class="text-xs font-bold text-slate-800 dark:text-slate-100">Privacy Home/Work Trim</p>
+                  <p class="text-[11px] text-slate-500 dark:text-slate-400">Trims the first &amp; last 1.5 km of longer routes so your exact street address is never exposed</p>
+                </div>
+              </label>
+            </div>
+
+            <!-- Step 3: Cloud Route & Area Enrichment -->
+            <div class="studio-card p-4 rounded-2xl bg-white/75 dark:bg-slate-900/50 border border-slate-200/90 dark:border-slate-800 space-y-3">
+              <div class="flex items-center justify-between gap-2">
+                <div>
+                  <h2 class="text-xs font-extrabold uppercase tracking-wider text-slate-700 dark:text-slate-300">Step 3. Cloud Route &amp; Area Enrichment</h2>
+                  <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">Runs automatically when you upload <code>Timeline.json</code> and re-renders the map live.</p>
+                </div>
+                <span class="px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider rounded-full bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25 shrink-0">
+                  Auto-Render
+                </span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                <div class="space-y-1.5">
+                  <button id="fetchOsrmBtn" type="button"
+                    class="w-full inline-flex items-center justify-center gap-2 px-3.5 py-3 rounded-xl text-xs font-bold bg-slate-50 dark:bg-slate-800 hover:bg-sky-500/15 hover:text-sky-600 dark:hover:text-sky-400 border border-slate-300/70 dark:border-slate-700 hover:-translate-y-0.5 transition">
+                    <svg id="fetchOsrmIcon" class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7" />
+                    </svg>
+                    <span id="fetchOsrmText">Snap Routes to Real Highways (OSRM)</span>
+                  </button>
+                  <div id="osrmProgressTrack" class="hidden w-full h-1.5 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden">
+                    <div id="osrmProgressBar" class="h-full bg-gradient-to-r from-sky-500 to-indigo-500 w-0 transition-all duration-150"></div>
+                  </div>
+                  <p class="text-[11px] text-slate-500 dark:text-slate-400 px-1">Aligns straight GPS jumps onto actual highways &amp; roads with local caching.</p>
+                </div>
+
+                <div class="space-y-1.5">
+                  <button id="resolveAreasBtn" type="button"
+                    class="w-full inline-flex items-center justify-center gap-2 px-3.5 py-3 rounded-xl text-xs font-bold bg-slate-50 dark:bg-slate-800 hover:bg-fuchsia-500/15 hover:text-fuchsia-600 dark:hover:text-fuchsia-400 border border-slate-300/70 dark:border-slate-700 hover:-translate-y-0.5 transition">
+                    <svg id="resolveAreasIcon" class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                    </svg>
+                    <span id="resolveAreasText">Auto-Detect Real Area &amp; City Names</span>
+                  </button>
+                  <div id="areaProgressTrack" class="hidden w-full h-1.5 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden">
+                    <div id="areaProgressBar" class="h-full bg-gradient-to-r from-fuchsia-500 to-sky-500 w-0 transition-all duration-150"></div>
+                  </div>
+                  <p class="text-[11px] text-slate-500 dark:text-slate-400 px-1">Converts raw GPS coordinates into real Area &amp; City labels via 3 cloud providers.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Send to Export Area Button (Below All Steps) -->
+            <button id="goToExportBtn" type="button"
+              class="btn-shimmer w-full inline-flex items-center justify-center gap-2.5 px-5 py-4 rounded-2xl font-bold text-sm text-white bg-gradient-to-r from-sky-500 via-indigo-500 to-fuchsia-500 hover:from-sky-400 hover:via-indigo-400 hover:to-fuchsia-400 hover:-translate-y-0.5 shadow-xl shadow-indigo-500/25 transition active:scale-[0.98]">
+              <span>Continue to Export Area (Style &amp; MP4)</span>
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- TAB 2: VERIFY TRIPS, DISTANCES & TIMES -->
+        <div id="tab-verify" class="tab-panel hidden space-y-4">
+          <!-- Summary Bar -->
+          <div class="grid grid-cols-3 gap-2.5">
+            <div class="p-3 rounded-2xl bg-white/80 dark:bg-slate-900/70 border border-slate-200 dark:border-slate-800 text-center">
+              <p class="text-[10px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">Trips</p>
+              <p id="statTrips" class="text-lg font-mono font-extrabold text-sky-600 dark:text-sky-400 mt-0.5">0</p>
+            </div>
+            <div class="p-3 rounded-2xl bg-white/80 dark:bg-slate-900/70 border border-slate-200 dark:border-slate-800 text-center">
+              <p class="text-[10px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">Total Distance</p>
+              <p id="statKm" class="text-lg font-mono font-extrabold text-fuchsia-600 dark:text-fuchsia-400 mt-0.5">0 km</p>
+            </div>
+            <div class="p-3 rounded-2xl bg-white/80 dark:bg-slate-900/70 border border-slate-200 dark:border-slate-800 text-center">
+              <p class="text-[10px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">Travel Time</p>
+              <p id="statTime" class="text-lg font-mono font-extrabold text-emerald-600 dark:text-emerald-400 mt-0.5">0m</p>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between">
+            <p class="text-xs text-slate-500 dark:text-slate-400">Customize Area/City names, distances, durations, or neon route colors below.</p>
+            <div class="flex items-center gap-1.5">
+              <button id="selectAllTripsBtn" type="button" class="text-xs px-2.5 py-1 rounded-lg bg-slate-200/80 dark:bg-slate-800 hover:bg-sky-500/20 hover:text-sky-600 dark:hover:text-sky-400 font-semibold transition">Select All</button>
+              <button id="selectNoneTripsBtn" type="button" class="text-xs px-2.5 py-1 rounded-lg bg-slate-200/80 dark:bg-slate-800 hover:bg-rose-500/20 hover:text-rose-500 font-semibold transition">Clear All</button>
+            </div>
+          </div>
+
+          <div id="tripListContainer" class="space-y-2.5 max-h-[430px] overflow-y-auto pr-1">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+
+        <!-- TAB 3: STYLE & INTERNAL MP4 EXPORT (3 Rearranged Sub-Cards) -->
+        <div id="tab-export" class="tab-panel hidden space-y-4">
+          <!-- Card A: Map Style, Camera Motion, Title, HUD Toggles -->
+          <div class="studio-card p-4 rounded-2xl bg-white/75 dark:bg-slate-900/50 border border-slate-200/90 dark:border-slate-800 space-y-3">
+            <div>
+              <h2 class="text-xs font-extrabold uppercase tracking-wider text-slate-700 dark:text-slate-300">A. Map Style, Camera &amp; HUD</h2>
+              <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">Smart Zoomer automatically slows down on short local trips so every turn is clearly visible.</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label for="mapStyleSelect" class="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1.5">Free Map Imagery</label>
+                <select id="mapStyleSelect"
+                  class="w-full px-3.5 py-2.5 rounded-xl text-sm bg-slate-50 dark:bg-slate-950/80 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-sky-500">
+                  <option value="satellite">Satellite HD (Esri World)</option>
+                  <option value="hybrid">Hybrid (Satellite + Roads/Labels)</option>
+                  <option value="dark">Dark Minimal (CartoDB Dark)</option>
+                </select>
+              </div>
+              <div>
+                <label for="cameraModeSelect" class="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1.5">Camera Motion</label>
+                <select id="cameraModeSelect"
+                  class="w-full px-3.5 py-2.5 rounded-xl text-sm bg-slate-50 dark:bg-slate-950/80 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-sky-500">
+                  <option value="zoomer">Smart Zoomer (Deep Local + Wide Long)</option>
+                  <option value="follow">Close-Up Marker Follow</option>
+                  <option value="overview">Fixed Full-Year Overview</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="titleInput" class="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-1.5">Reel Header Title</label>
+              <input id="titleInput" type="text" value="2026 TRAVEL TIMELINE" maxlength="36"
+                class="w-full px-3.5 py-2.5 rounded-xl text-sm bg-slate-50 dark:bg-slate-950/80 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-sky-500" />
+            </div>
+
+            <!-- HUD Toggle Grid -->
+            <div class="grid grid-cols-2 gap-2">
+              <label class="flex items-center gap-2 p-2.5 rounded-xl bg-slate-50/90 dark:bg-slate-950/60 border border-slate-200 dark:border-slate-800 cursor-pointer text-xs font-semibold">
+                <input id="toggleAreaPins" type="checkbox" checked class="w-4 h-4 rounded accent-sky-500" />
+                Area &amp; City Map Pins
+              </label>
+              <label class="flex items-center gap-2 p-2.5 rounded-xl bg-slate-50/90 dark:bg-slate-950/60 border border-slate-200 dark:border-slate-800 cursor-pointer text-xs font-semibold">
+                <input id="toggleRoutePill" type="checkbox" checked class="w-4 h-4 rounded accent-sky-500" />
+                Active Route + Time Pill
+              </label>
+            </div>
+          </div>
+
+          <!-- Card B: Internal MP4 Export -->
+          <div class="studio-card p-4 rounded-2xl bg-white/75 dark:bg-slate-900/50 border border-slate-200/90 dark:border-slate-800 space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <div>
+                <h2 class="text-xs font-extrabold uppercase tracking-wider text-slate-700 dark:text-slate-300">B. Internal MP4 Export</h2>
+                <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">Renders directly inside your browser -- ready for Instagram Reels, Shorts &amp; TikTok.</p>
+              </div>
+              <span id="encoderModeBadge" class="text-[10px] font-mono px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25 shrink-0">
+                Auto HW/SW H.264
+              </span>
+            </div>
+
+            <div class="grid grid-cols-3 gap-2.5">
+              <div>
+                <label for="resSelect" class="block text-[11px] font-semibold text-slate-500 dark:text-slate-400 mb-1">Resolution (9:16)</label>
+                <select id="resSelect" class="w-full px-2.5 py-2 rounded-xl text-xs font-bold bg-slate-50 dark:bg-slate-950/80 border border-slate-200 dark:border-slate-700">
+                  <option value="720">720 × 1280</option>
+                  <option value="1080">1080 × 1920</option>
+                </select>
+              </div>
+              <div>
+                <label for="fpsSelect" class="block text-[11px] font-semibold text-slate-500 dark:text-slate-400 mb-1">Frame Rate</label>
+                <select id="fpsSelect" class="w-full px-2.5 py-2 rounded-xl text-xs font-bold bg-slate-50 dark:bg-slate-950/80 border border-slate-200 dark:border-slate-700">
+                  <option value="30">30 FPS</option>
+                  <option value="60" selected>60 FPS (Ultra)</option>
+                </select>
+              </div>
+              <div>
+                <label for="durSelect" class="block text-[11px] font-semibold text-slate-500 dark:text-slate-400 mb-1">Duration</label>
+                <select id="durSelect" class="w-full px-2.5 py-2 rounded-xl text-xs font-bold bg-slate-50 dark:bg-slate-950/80 border border-slate-200 dark:border-slate-700">
+                  <option value="15">15 sec</option>
+                  <option value="20">20 sec</option>
+                  <option value="28" selected>28 sec</option>
+                  <option value="45">45 sec</option>
+                  <option value="60">1 min</option>
+                  <option value="90">1 min 30 sec</option>
+                  <option value="120">2 min</option>
+                </select>
+              </div>
+            </div>
+
+            <button id="exportVideoBtn" type="button"
+              class="btn-shimmer w-full inline-flex items-center justify-center gap-2.5 px-5 py-4 rounded-2xl font-bold text-sm text-white bg-gradient-to-r from-fuchsia-500 via-purple-500 to-sky-500 hover:from-fuchsia-400 hover:via-purple-400 hover:to-sky-400 hover:-translate-y-0.5 shadow-xl shadow-purple-500/25 transition active:scale-[0.99] disabled:opacity-50 disabled:cursor-not-allowed">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+              </svg>
+              <span id="exportBtnText">Render &amp; Download 9:16 MP4 Video</span>
+            </button>
+
+            <p id="exportHint" class="text-[11px] text-center text-slate-500 dark:text-slate-400">
+              Guarantees 100% loaded map tiles per frame · WebCodecs H.264 + mp4-muxer · Automatic software retry.
+            </p>
+          </div>
+
+          <!-- Card C: Collapsible Hybrid Cloud & Cache Management -->
+          <details class="group p-4 rounded-2xl bg-white/75 dark:bg-slate-900/50 border border-slate-200/90 dark:border-slate-800">
+            <summary class="flex items-center justify-between cursor-pointer select-none list-none">
+              <div class="flex items-center gap-2">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-slate-700 dark:text-slate-300">C. Hybrid Cloud &amp; Cache</span>
+                <span id="cacheCountBadge" class="text-[10px] font-mono px-2 py-0.5 rounded-full bg-sky-500/15 text-sky-700 dark:text-sky-300">0 cached</span>
+              </div>
+              <svg class="w-4 h-4 text-slate-400 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </summary>
+            <div class="mt-3 pt-3 border-t border-slate-200 dark:border-slate-800 space-y-3">
+              <div class="flex items-center justify-between text-xs">
+                <span class="text-slate-500 dark:text-slate-400">Cached Routes &amp; Places: <strong id="cacheStatsText" class="font-mono text-slate-700 dark:text-slate-200">0 routes · 0 places</strong></span>
+                <button id="clearCacheBtn" type="button"
+                  class="px-2.5 py-1 rounded-lg text-[11px] font-bold bg-rose-500/15 hover:bg-rose-500/25 text-rose-600 dark:text-rose-400 transition">
+                  Clear Saved Cache
+                </button>
+              </div>
+              <div>
+                <label for="cloudRenderUrlInput" class="block text-[11px] font-semibold text-slate-500 dark:text-slate-400 mb-1">Optional Cloud Render Server URL (Advanced)</label>
+                <input id="cloudRenderUrlInput" type="url" placeholder="https://your-render-worker.example.com/render"
+                  class="w-full px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-slate-950/80 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-sky-500" />
+              </div>
+            </div>
+          </details>
+        </div>
+
+        <!-- TAB 4: HELP GUIDE -->
+        <div id="tab-help" class="tab-panel hidden space-y-4">
+          <div class="p-4 rounded-2xl bg-sky-500/10 border border-sky-500/25 space-y-1.5">
+            <h2 class="text-sm font-extrabold text-sky-700 dark:text-sky-300">How to Download Your Google Maps Timeline.json</h2>
+            <p class="text-xs text-slate-600 dark:text-slate-300">
+              Export your location history from your device or Google Takeout, then drop the JSON file into <strong>1. Upload Data</strong>.
+            </p>
+          </div>
+
+          <!-- Android 2025/2026 -->
+          <div class="p-4 rounded-2xl bg-white/75 dark:bg-slate-900/50 border border-slate-200/90 dark:border-slate-800 space-y-2">
+            <h3 class="text-xs font-extrabold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">1. Android (2025 / 2026 On-Device Timeline)</h3>
+            <ol class="list-decimal list-inside text-xs text-slate-600 dark:text-slate-300 space-y-1.5 leading-relaxed">
+              <li>Open <strong>Settings</strong> → <strong>Location</strong> → <strong>Location Services</strong> → <strong>Timeline</strong>.</li>
+              <li>Tap <strong>Export Timeline data</strong>.</li>
+              <li>Save the generated <code>Timeline.json</code> file to your phone storage and upload it here.</li>
+            </ol>
+          </div>
+
+          <!-- iPhone / iOS -->
+          <div class="p-4 rounded-2xl bg-white/75 dark:bg-slate-900/50 border border-slate-200/90 dark:border-slate-800 space-y-2">
+            <h3 class="text-xs font-extrabold uppercase tracking-wider text-sky-600 dark:text-sky-400">2. iPhone / iOS (Google Maps App)</h3>
+            <ol class="list-decimal list-inside text-xs text-slate-600 dark:text-slate-300 space-y-1.5 leading-relaxed">
+              <li>Open <strong>Google Maps</strong> → tap your <strong>Profile</strong> picture → <strong>Your Timeline</strong>.</li>
+              <li>Tap the <strong>••• Settings</strong> menu (top right) → <strong>Location &amp; privacy settings</strong>.</li>
+              <li>Tap <strong>Export Timeline data</strong> and save <code>Timeline.json</code> to the <strong>Files</strong> app.</li>
+            </ol>
+          </div>
+
+          <!-- Legacy Google Takeout -->
+          <div class="p-4 rounded-2xl bg-white/75 dark:bg-slate-900/50 border border-slate-200/90 dark:border-slate-800 space-y-2">
+            <h3 class="text-xs font-extrabold uppercase tracking-wider text-fuchsia-600 dark:text-fuchsia-400">3. Legacy Google Takeout</h3>
+            <ol class="list-decimal list-inside text-xs text-slate-600 dark:text-slate-300 space-y-1.5 leading-relaxed">
+              <li>Visit <code>takeout.google.com</code> → click <strong>Deselect all</strong>.</li>
+              <li>Check <strong>Location History (Timeline)</strong> → click <strong>Next step</strong> → <strong>Create export</strong>.</li>
+              <li>Unzip the download and upload <code>Records.json</code> or any monthly <code>Semantic Location History</code> JSON file.</li>
+            </ol>
+          </div>
+
+          <!-- Troubleshooting & Fast Render Tips -->
+          <div class="p-4 rounded-2xl bg-white/75 dark:bg-slate-900/50 border border-slate-200/90 dark:border-slate-800 space-y-1.5">
+            <h3 class="text-xs font-extrabold uppercase tracking-wider text-amber-600 dark:text-amber-400">Troubleshooting &amp; Fast Render Tips</h3>
+            <ul class="list-disc list-inside text-xs text-slate-600 dark:text-slate-300 space-y-1.5 leading-relaxed">
+              <li><strong>Zero Blank Map Frames:</strong> Every frame verifies its map tiles are loaded before encoding, with persistent low-zoom background tiles to eliminate black flashes.</li>
+              <li><strong>Fastest Export:</strong> Use <strong>720 × 1280 @ 30 FPS</strong> for rapid mobile exports, or <strong>1080 × 1920 @ 60 FPS</strong> on desktop Chrome/Edge.</li>
+              <li><strong>Privacy Trim:</strong> Enable <em>Privacy Home/Work Trim</em> in Tab 1 to clip the first &amp; last 1.5 km of longer routes.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- TAB 5: ABOUT & DEVELOPMENT CREDITS -->
+        <div id="tab-about" class="tab-panel hidden space-y-4">
+          <div class="p-4 rounded-2xl bg-white/75 dark:bg-slate-900/50 border border-slate-200/90 dark:border-slate-800 space-y-2">
+            <div class="flex items-center gap-2">
+              <h2 class="text-sm font-extrabold">Travel Timeline Studio</h2>
+              <span class="px-1.5 py-0.5 text-[10px] font-extrabold uppercase rounded bg-gradient-to-r from-fuchsia-500 to-sky-500 text-white">ULTRA</span>
+            </div>
+            <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+              A 9:16 Satellite Travel Reel Maker that transforms your Google Maps <code>Timeline.json</code> into cinematic, glowing vertical MP4 videos with Smart Zoomer camera physics and Area + City pins.
+            </p>
+          </div>
+
+          <!-- Development Credits (Inspired by LJ QC Analyzer) -->
+          <div class="p-4 rounded-2xl bg-white/75 dark:bg-slate-900/50 border border-slate-200/90 dark:border-slate-800 space-y-3">
+            <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-700 dark:text-slate-300">About &amp; Development Credits</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+              <!-- Developer -->
+              <div class="bg-slate-50/90 dark:bg-slate-950/70 border border-slate-200 dark:border-slate-800 rounded-xl p-3 flex items-center gap-3 shadow-sm">
+                <div class="w-9 h-9 rounded-full bg-gradient-to-br from-sky-500 to-indigo-600 text-white flex items-center justify-center font-bold text-xs shrink-0 shadow">MM</div>
+                <div class="min-w-0">
+                  <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Developer</div>
+                  <div class="text-xs font-extrabold text-slate-800 dark:text-slate-100 truncate">Masud Molla</div>
+                  <div class="text-[11px] text-slate-500 dark:text-slate-400 truncate">Creator &amp; Design</div>
+                  <a href="https://github.com/i-am-masud-molla" target="_blank" rel="noopener noreferrer"
+                    class="mt-1 inline-flex items-center gap-1 text-[11px] font-semibold text-sky-600 dark:text-sky-400 hover:underline truncate max-w-full" title="Visit Masud Molla on GitHub">
+                    <img src="https://github.githubassets.com/favicons/favicon.svg" alt="GitHub" class="w-3.5 h-3.5 object-contain shrink-0 dark:invert" />
+                    <span class="truncate">i-am-masud-molla</span>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Google Gemini -->
+              <div class="bg-slate-50/90 dark:bg-slate-950/70 border border-slate-200 dark:border-slate-800 rounded-xl p-3 flex items-center gap-3 shadow-sm">
+                <div class="w-9 h-9 rounded-full bg-sky-500/15 border border-sky-500/30 flex items-center justify-center shrink-0">
+                  <img src="https://www.gstatic.com/lamda/images/gemini_sparkle_v002_d4735304ff6292a690345.svg" alt="Google Gemini Logo" class="w-5 h-5 object-contain" />
+                </div>
+                <div class="min-w-0">
+                  <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400">AI Partner</div>
+                  <div class="text-xs font-extrabold text-slate-800 dark:text-slate-100 truncate">Google Gemini</div>
+                  <div class="text-[11px] text-slate-500 dark:text-slate-400 truncate">Code &amp; Architecture</div>
+                </div>
+              </div>
+
+              <!-- GitHub -->
+              <div class="bg-slate-50/90 dark:bg-slate-950/70 border border-slate-200 dark:border-slate-800 rounded-xl p-3 flex items-center gap-3 shadow-sm">
+                <div class="w-9 h-9 rounded-full bg-slate-200/80 dark:bg-slate-800 border border-slate-300/70 dark:border-slate-700 flex items-center justify-center shrink-0">
+                  <img src="https://github.githubassets.com/favicons/favicon.svg" alt="GitHub Logo" class="w-5 h-5 object-contain dark:invert" />
+                </div>
+                <div class="min-w-0">
+                  <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Platform</div>
+                  <div class="text-xs font-extrabold text-slate-800 dark:text-slate-100 truncate">GitHub Pages</div>
+                  <div class="text-[11px] text-slate-500 dark:text-slate-400 truncate">Hosting &amp; Version Control</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 100% Local Privacy Guarantee -->
+          <div class="p-4 rounded-2xl bg-emerald-500/10 border border-emerald-500/25 space-y-2">
+            <h3 class="text-xs font-extrabold uppercase tracking-wider text-emerald-700 dark:text-emerald-300">100% Local Privacy Guarantee</h3>
+            <p class="text-xs text-slate-700 dark:text-slate-300 leading-relaxed">
+              <strong>Local Processing:</strong> JSON parsing, trip splitting, Catmull-Rom &amp; geodesic curves, Smart Zoomer camera math, Canvas 2D rendering, and H.264 MP4 encoding run 100% locally in your browser. Your <code>Timeline.json</code> never leaves your device.
+            </p>
+            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+              <strong>Optional Cloud Acceleration:</strong> Map imagery tiles (Esri World / CartoDB) and OSRM road routing or Cloud reverse-geocoding (BigDataCloud / Photon / OSM Nominatim) only send anonymous coordinates and are cached locally.
+            </p>
+          </div>
+
+          <!-- Technical Engine Specs -->
+          <div class="space-y-2">
+            <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-700 dark:text-slate-300">Technical Engine Specs</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              <div class="p-3 rounded-2xl bg-white/75 dark:bg-slate-900/50 border border-slate-200/90 dark:border-slate-800">
+                <p class="text-xs font-bold text-sky-600 dark:text-sky-400">WebCodecs H.264 + mp4-muxer</p>
+                <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">Pre-warmed muxer, queue backpressure, automatic HW→SW fallback, and zero-blank-frame tile sync.</p>
+              </div>
+              <div class="p-3 rounded-2xl bg-white/75 dark:bg-slate-900/50 border border-slate-200/90 dark:border-slate-800">
+                <p class="text-xs font-bold text-fuchsia-600 dark:text-fuchsia-400">4-Pass Neon + ImageBitmap Tiles</p>
+                <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">Off-thread GPU tile decoding, protected base-map cache, WeakMap gradients, and 650-tile LRU cap.</p>
+              </div>
+              <div class="p-3 rounded-2xl bg-white/75 dark:bg-slate-900/50 border border-slate-200/90 dark:border-slate-800">
+                <p class="text-xs font-bold text-emerald-600 dark:text-emerald-400">Catmull-Rom + OSRM Routing</p>
+                <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">Smooth road splines, elevated geodesic arcs, and 3× parallel OSRM highway snapping.</p>
+              </div>
+              <div class="p-3 rounded-2xl bg-white/75 dark:bg-slate-900/50 border border-slate-200/90 dark:border-slate-800">
+                <p class="text-xs font-bold text-amber-600 dark:text-amber-400">Esri World + CartoDB Multi-CDN</p>
+                <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">Satellite HD, Hybrid Labels, and Dark Minimal imagery with 58-hub offline gazetteer.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </section>
+    </div>
+  </main>
+
+  <!-- Mobile-Only Fixed Bottom Navigation Bar -->
+  <nav aria-label="Mobile Navigation"
+    class="lg:hidden fixed bottom-0 inset-x-0 z-40 glass-panel border-t border-slate-200/80 dark:border-white/10 px-2 py-1.5">
+    <div class="grid grid-cols-5 gap-1 max-w-md mx-auto">
+      <button type="button" data-tab="data" aria-selected="true"
+        class="mobile-nav-btn flex flex-col items-center justify-center py-1.5 rounded-xl text-[10px] font-bold text-slate-500 dark:text-slate-400 transition">
+        <svg class="w-4 h-4 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"/></svg>
+        Upload
+      </button>
+      <button type="button" data-tab="verify" aria-selected="false"
+        class="mobile-nav-btn flex flex-col items-center justify-center py-1.5 rounded-xl text-[10px] font-bold text-slate-500 dark:text-slate-400 transition">
+        <svg class="w-4 h-4 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>
+        Trips
+      </button>
+      <button type="button" data-tab="export" aria-selected="false"
+        class="mobile-nav-btn flex flex-col items-center justify-center py-1.5 rounded-xl text-[10px] font-bold text-slate-500 dark:text-slate-400 transition">
+        <svg class="w-4 h-4 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+        MP4
+      </button>
+      <button type="button" data-tab="help" aria-selected="false"
+        class="mobile-nav-btn flex flex-col items-center justify-center py-1.5 rounded-xl text-[10px] font-bold text-slate-500 dark:text-slate-400 transition">
+        <svg class="w-4 h-4 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        Guide
+      </button>
+      <button type="button" data-tab="about" aria-selected="false"
+        class="mobile-nav-btn flex flex-col items-center justify-center py-1.5 rounded-xl text-[10px] font-bold text-slate-500 dark:text-slate-400 transition">
+        <svg class="w-4 h-4 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        Credits
+      </button>
+    </div>
+  </nav>
+
+  <script>
+    /*************************************************************************
+     * TRAVEL TIMELINE STUDIO ULTRA -- Zero-Black-Frame Fast-Render Core Engine
+     * - Light Mode Default + Smooth UI Animations + Rich Micro-Descriptions
+     * - Step-by-Step Post-Upload Reveal + Direct Export Button + Larger Pins
+     * - Auto-Starts & Live-Renders OSRM + Area/City Enrichment on Upload
+     * - Smart Short-Distance Pacing (Extra Screen Time When Zoomed In)
+     * - Background Base-Map Preloader + Protected Low-Zoom Tiles (z <= 6)
+     * - Per-Frame Tile Readiness Guarantee Before Encoding (Zero Blank Maps)
+     * - Always-Visible Floating Render Card + 1m30s & 2m Durations
+     *************************************************************************/
+
+    const NEON_PALETTE = [
+      '#22d3ee', // Cyan
+      '#f472b6', // Magenta
+      '#fbbf24', // Amber
+      '#34d399', // Emerald
+      '#a78bfa', // Violet
+      '#fb7185', // Coral
+      '#a3e635', // Lime
+      '#38bdf8'  // Sky
+    ];
+
+    const MONTH_NAMES = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC'];
+
+    const STORAGE_KEYS = {
+      osrm: 'tts_osrm_v1',
+      geo: 'tts_geo_v1',
+      cloudUrl: 'tts_cloud_url_v1'
+    };
+
+    const MAX_TILE_CACHE_SIZE = 650;
+    const SUPPORTS_IMAGE_BITMAP = typeof createImageBitmap === 'function';
+
+    // Built-in Offline Area + City Gazetteer (Complete 58 Entries: India + Global Hubs)
+    const AREA_CITY_GAZETTEER = [
+      // Maharashtra & Goa
+      ['Bandra West', 'Mumbai', 19.0596, 72.8295],
+      ['Colaba', 'Mumbai', 18.9067, 72.8147],
+      ['Andheri West', 'Mumbai', 19.1136, 72.8697],
+      ['Vashi', 'Navi Mumbai', 19.0771, 72.9986],
+      ['Khandala Ghat', 'Lonavala', 18.7569, 73.3770],
+      ['Tungarli', 'Lonavala', 18.7546, 73.4062],
+      ['Koregaon Park', 'Pune', 18.5362, 73.8940],
+      ['Hinjewadi', 'Pune', 18.5913, 73.7389],
+      ['Baga Beach', 'North Goa', 15.5553, 73.7517],
+      ['Panjim', 'Goa', 15.4909, 73.8278],
+      ['Madgaon', 'South Goa', 15.2832, 73.9862],
+      ['Panchavati', 'Nashik', 20.0080, 73.7920],
+      ['Sitabuldi', 'Nagpur', 21.1458, 79.0882],
+      // Andhra Pradesh & Telangana
+      ['Navuluru', 'Mangalagiri', 16.4307, 80.5625],
+      ['Benz Circle', 'Vijayawada', 16.5062, 80.6480],
+      ['Brodipet', 'Guntur', 16.3067, 80.4365],
+      ['Hitech City', 'Hyderabad', 17.4435, 78.3772],
+      ['Banjara Hills', 'Hyderabad', 17.4156, 78.4347],
+      ['RK Beach', 'Visakhapatnam', 17.7143, 83.3237],
+      ['Araku Valley', 'Visakhapatnam', 18.3273, 82.8775],
+      ['Tirumala', 'Tirupati', 13.6833, 79.3472],
+      ['Hanamkonda', 'Warangal', 18.0000, 79.5500],
+      // Karnataka, Tamil Nadu & Kerala
+      ['Koramangala', 'Bengaluru', 12.9352, 77.6245],
+      ['Indiranagar', 'Bengaluru', 12.9784, 77.6408],
+      ['Nandi Hills', 'Chikkaballapur', 13.3702, 77.6835],
+      ['Gokulam', 'Mysuru', 12.3270, 76.6250],
+      ['Madikeri', 'Coorg', 12.4244, 75.7382],
+      ['Hampi Bazaar', 'Hampi', 15.3350, 76.4600],
+      ['T. Nagar', 'Chennai', 13.0418, 80.2341],
+      ['White Town', 'Puducherry', 11.9338, 79.8358],
+      ['Charing Cross', 'Ooty', 11.4102, 76.7060],
+      ['Fort Kochi', 'Kochi', 9.9658, 76.2421],
+      ['Tea Gardens', 'Munnar', 10.0889, 77.0595],
+      // North, West & East India
+      ['Connaught Place', 'New Delhi', 28.6315, 77.2167],
+      ['Cyber City', 'Gurugram', 28.4950, 77.0895],
+      ['Sector 18', 'Noida', 28.5706, 77.3261],
+      ['Pink City', 'Jaipur', 26.9124, 75.7873],
+      ['Lake Pichola', 'Udaipur', 24.5764, 73.6835],
+      ['Taj Ganj', 'Agra', 27.1751, 78.0421],
+      ['Dashashwamedh', 'Varanasi', 25.3068, 83.0104],
+      ['Tapovan', 'Rishikesh', 30.1290, 78.3220],
+      ['Mall Road', 'Shimla', 31.1048, 77.1734],
+      ['Old Manali', 'Manali', 32.2570, 77.1820],
+      ['Dal Lake', 'Srinagar', 34.1106, 74.8683],
+      ['Main Bazaar', 'Leh', 34.1642, 77.5848],
+      ['Park Street', 'Kolkata', 22.5513, 88.3528],
+      ['Chowrasta', 'Darjeeling', 27.0410, 88.2663],
+      ['SG Highway', 'Ahmedabad', 23.0225, 72.5070],
+      ['Marine Drive', 'Kochi', 9.9816, 76.2764],
+      ['GS Road', 'Guwahati', 26.1445, 91.7700],
+      // Global Hubs
+      ['Soho', 'London', 51.5136, -0.1365],
+      ['Le Marais', 'Paris', 48.8575, 2.3584],
+      ['Manhattan', 'New York', 40.7580, -73.9855],
+      ['Downtown', 'Dubai', 25.1972, 55.2744],
+      ['Marina Bay', 'Singapore', 1.2834, 103.8607],
+      ['Shibuya', 'Tokyo', 35.6595, 139.7004],
+      ['Sukhumvit', 'Bangkok', 13.7367, 100.5612],
+      ['Ubud', 'Bali', -8.5069, 115.2625],
+      ['Circular Quay', 'Sydney', -33.8618, 151.2108]
+    ];
+
+    function safeStorageGet(key, fallback = null) {
+      try {
+        const raw = localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : fallback;
+      } catch {
+        return fallback;
+      }
+    }
+
+    function safeStorageSet(key, value) {
+      try {
+        localStorage.setItem(key, JSON.stringify(value));
+      } catch { /* ignore */ }
+    }
+
+    function safeStorageRemove(key) {
+      try {
+        localStorage.removeItem(key);
+      } catch { /* ignore */ }
+    }
+
+    // Application State
+    const state = {
+      allTrips: [],
+      filteredTrips: [],
+      yearFilter: '2026',
+      minDistKm: 2,
+      durationSec: 28,
+      fps: 60,
+      resolution: 720,
+      mapStyle: 'satellite', // 'satellite' | 'hybrid' | 'dark'
+      cameraMode: 'zoomer',  // 'zoomer' | 'follow' | 'overview'
+      privacyTrim: false,
+      title: '2026 TRAVEL TIMELINE',
+      showAreaPins: true,
+      showRoutePill: true,
+      progress: 0,
+      isPlaying: false,
+      isExporting: false,
+      cancelExport: false,
+      lastFrameTime: 0,
+      camX: 0.71,
+      camY: 0.45,
+      camZoom: 5.5,
+      camInitialized: false,
+      tileCache: new Map(),
+      geocodeCache: new Map(Object.entries(safeStorageGet(STORAGE_KEYS.geo, {}) || {})),
+      osrmCache: new Map(Object.entries(safeStorageGet(STORAGE_KEYS.osrm, {}) || {})),
+      mp4MuxerPromise: null,
+      enrichmentRunId: 0
+    };
+
+    const els = {
+      canvas: document.getElementById('mapCanvas'),
+      stageBody: document.getElementById('stageBody'),
+      mobilePreviewToggle: document.getElementById('mobilePreviewToggle'),
+      mobileMiniBar: document.getElementById('mobileMiniBar'),
+      mobileMiniPlayBtn: document.getElementById('mobileMiniPlayBtn'),
+      mobileMiniPlayLabel: document.getElementById('mobileMiniPlayLabel'),
+      mobileMiniTime: document.getElementById('mobileMiniTime'),
+      mobileMiniPct: document.getElementById('mobileMiniPct'),
+      dropZone: document.getElementById('dropZone'),
+      fileInput: document.getElementById('fileInput'),
+      postUploadSteps: document.getElementById('postUploadSteps'),
+      goToExportBtn: document.getElementById('goToExportBtn'),
+      fileStatusBadge: document.getElementById('fileStatusBadge'),
+      yearSelect: document.getElementById('yearSelect'),
+      minDistSlider: document.getElementById('minDistSlider'),
+      minDistVal: document.getElementById('minDistVal'),
+      privacyTrimToggle: document.getElementById('privacyTrimToggle'),
+      fetchOsrmBtn: document.getElementById('fetchOsrmBtn'),
+      fetchOsrmText: document.getElementById('fetchOsrmText'),
+      osrmProgressTrack: document.getElementById('osrmProgressTrack'),
+      osrmProgressBar: document.getElementById('osrmProgressBar'),
+      resolveAreasBtn: document.getElementById('resolveAreasBtn'),
+      resolveAreasText: document.getElementById('resolveAreasText'),
+      areaProgressTrack: document.getElementById('areaProgressTrack'),
+      areaProgressBar: document.getElementById('areaProgressBar'),
+      statTrips: document.getElementById('statTrips'),
+      statKm: document.getElementById('statKm'),
+      statTime: document.getElementById('statTime'),
+      tripListContainer: document.getElementById('tripListContainer'),
+      selectAllTripsBtn: document.getElementById('selectAllTripsBtn'),
+      selectNoneTripsBtn: document.getElementById('selectNoneTripsBtn'),
+      mapStyleSelect: document.getElementById('mapStyleSelect'),
+      cameraModeSelect: document.getElementById('cameraModeSelect'),
+      titleInput: document.getElementById('titleInput'),
+      toggleAreaPins: document.getElementById('toggleAreaPins'),
+      toggleRoutePill: document.getElementById('toggleRoutePill'),
+      resSelect: document.getElementById('resSelect'),
+      fpsSelect: document.getElementById('fpsSelect'),
+      durSelect: document.getElementById('durSelect'),
+      scrubber: document.getElementById('scrubber'),
+      timeCurrent: document.getElementById('timeCurrent'),
+      timeTotal: document.getElementById('timeTotal'),
+      progressPct: document.getElementById('progressPct'),
+      playPauseBtn: document.getElementById('playPauseBtn'),
+      playIcon: document.getElementById('playIcon'),
+      pauseIcon: document.getElementById('pauseIcon'),
+      playPauseLabel: document.getElementById('playPauseLabel'),
+      restartBtn: document.getElementById('restartBtn'),
+      snapshotBtn: document.getElementById('snapshotBtn'),
+      exportVideoBtn: document.getElementById('exportVideoBtn'),
+      exportBtnText: document.getElementById('exportBtnText'),
+      exportHint: document.getElementById('exportHint'),
+      engineBadge: document.getElementById('engineBadge'),
+      encoderModeBadge: document.getElementById('encoderModeBadge'),
+      cacheCountBadge: document.getElementById('cacheCountBadge'),
+      cacheStatsText: document.getElementById('cacheStatsText'),
+      clearCacheBtn: document.getElementById('clearCacheBtn'),
+      cloudRenderUrlInput: document.getElementById('cloudRenderUrlInput'),
+      renderOverlay: document.getElementById('renderOverlay'),
+      renderTitle: document.getElementById('renderTitle'),
+      renderDetail: document.getElementById('renderDetail'),
+      renderBar: document.getElementById('renderBar'),
+      renderEta: document.getElementById('renderEta'),
+      cancelRenderBtn: document.getElementById('cancelRenderBtn'),
+      themeToggle: document.getElementById('themeToggle'),
+      toastContainer: document.getElementById('toastContainer')
+    };
+
+    const ctx = els.canvas.getContext('2d', { alpha: false, desynchronized: true });
+
+    function getMp4Muxer() {
+      if (!state.mp4MuxerPromise) {
+        state.mp4MuxerPromise = import('https://cdn.jsdelivr.net/npm/mp4-muxer@5.1.3/+esm')
+          .catch(() => import('https://unpkg.com/mp4-muxer@5.1.3/build/mp4-muxer.mjs'));
+      }
+      return state.mp4MuxerPromise;
+    }
+
+    /*************************************************************************
+     * ENRICHMENT BUTTON STATE HELPERS (Default / Live Progress / Done Count)
+     *************************************************************************/
+    const ENRICH_BTN_BASE_OSRM = 'w-full inline-flex items-center justify-center gap-2 px-3.5 py-3 rounded-xl text-xs font-bold bg-slate-50 dark:bg-slate-800 hover:bg-sky-500/15 hover:text-sky-600 dark:hover:text-sky-400 border border-slate-300/70 dark:border-slate-700 hover:-translate-y-0.5 transition';
+    const ENRICH_BTN_BASE_AREA = 'w-full inline-flex items-center justify-center gap-2 px-3.5 py-3 rounded-xl text-xs font-bold bg-slate-50 dark:bg-slate-800 hover:bg-fuchsia-500/15 hover:text-fuchsia-600 dark:hover:text-fuchsia-400 border border-slate-300/70 dark:border-slate-700 hover:-translate-y-0.5 transition';
+    const ENRICH_BTN_DONE = 'w-full inline-flex items-center justify-center gap-2 px-3.5 py-3 rounded-xl text-xs font-bold bg-emerald-500/15 dark:bg-emerald-500/20 text-emerald-700 dark:text-emerald-300 border border-emerald-500/40 hover:bg-emerald-500/25 transition';
+
+    function resetEnrichmentButtons() {
+      els.fetchOsrmBtn.className = ENRICH_BTN_BASE_OSRM;
+      els.fetchOsrmBtn.disabled = false;
+      els.fetchOsrmText.textContent = 'Snap Routes to Real Highways (OSRM)';
+      els.osrmProgressTrack.classList.add('hidden');
+      els.osrmProgressBar.style.width = '0%';
+
+      els.resolveAreasBtn.className = ENRICH_BTN_BASE_AREA;
+      els.resolveAreasBtn.disabled = false;
+      els.resolveAreasText.textContent = 'Auto-Detect Real Area & City Names';
+      els.areaProgressTrack.classList.add('hidden');
+      els.areaProgressBar.style.width = '0%';
+    }
+
+    /*************************************************************************
+     * FAST RENDER CACHES (Pre-Baked Glow Sprites & Per-Context WeakMap Gradients)
+     *************************************************************************/
+    const glowSpriteCache = new Map();
+    const gradientCache = new WeakMap();
+
+    function getGlowSprite(color) {
+      if (glowSpriteCache.has(color)) return glowSpriteCache.get(color);
+      const size = 64;
+      const c = document.createElement('canvas');
+      c.width = size;
+      c.height = size;
+      const g = c.getContext('2d');
+      const r = size / 2;
+      const rad = g.createRadialGradient(r, r, 2, r, r, r);
+      rad.addColorStop(0, '#ffffff');
+      rad.addColorStop(0.24, '#ffffff');
+      rad.addColorStop(0.46, color);
+      rad.addColorStop(1, 'rgba(0, 0, 0, 0)');
+      g.fillStyle = rad;
+      g.fillRect(0, 0, size, size);
+      glowSpriteCache.set(color, c);
+      return c;
+    }
+
+    function getCachedGradients(targetCtx, W, H) {
+      let ctxMap = gradientCache.get(targetCtx);
+      if (!ctxMap) {
+        ctxMap = new Map();
+        gradientCache.set(targetCtx, ctxMap);
+      }
+      const key = `${W}x${H}`;
+      if (ctxMap.has(key)) return ctxMap.get(key);
+
+      const scale = W / 720;
+      const vignette = targetCtx.createRadialGradient(W / 2, H / 2, W * 0.22, W / 2, H / 2, H * 0.72);
+      vignette.addColorStop(0, 'rgba(4, 9, 20, 0.20)');
+      vignette.addColorStop(1, 'rgba(3, 6, 16, 0.78)');
+
+      const pad = 30 * scale;
+      const barX = pad + 24 * scale;
+      const barW = W - pad * 2 - 48 * scale;
+      const progressBar = targetCtx.createLinearGradient(barX, 0, barX + barW, 0);
+      progressBar.addColorStop(0, '#22d3ee');
+      progressBar.addColorStop(0.5, '#a855f7');
+      progressBar.addColorStop(1, '#f472b6');
+
+      const bundle = { vignette, progressBar };
+      ctxMap.set(key, bundle);
+      return bundle;
+    }
+
+    /*************************************************************************
+     * UTILITIES: Toast, HTML Escaping, Cache UI, Math, Formatting, Mercator
+     *************************************************************************/
+    function escapeHtml(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function updateCacheUI() {
+      const rCount = state.osrmCache.size;
+      const gCount = state.geocodeCache.size;
+      els.cacheCountBadge.textContent = `${rCount + gCount} cached`;
+      els.cacheStatsText.textContent = `${rCount} routes · ${gCount} places`;
+    }
+
+    function persistCaches() {
+      safeStorageSet(STORAGE_KEYS.osrm, Object.fromEntries(state.osrmCache));
+      safeStorageSet(STORAGE_KEYS.geo, Object.fromEntries(state.geocodeCache));
+      updateCacheUI();
+    }
+
+    function showToast(message, type = 'info') {
+      const styles = {
+        info: 'bg-slate-900 dark:bg-slate-800 text-white border-sky-500/40',
+        success: 'bg-emerald-950 text-emerald-100 border-emerald-500/50',
+        error: 'bg-rose-950 text-rose-100 border-rose-500/50'
+      };
+      const el = document.createElement('div');
+      el.className = `pointer-events-auto px-4 py-3 rounded-xl border shadow-xl text-xs sm:text-sm font-medium transition-all duration-300 transform translate-y-2 opacity-0 ${styles[type] || styles.info}`;
+      el.textContent = message;
+      els.toastContainer.appendChild(el);
+      requestAnimationFrame(() => el.classList.remove('translate-y-2', 'opacity-0'));
+      setTimeout(() => {
+        el.classList.add('opacity-0', 'translate-y-2');
+        setTimeout(() => el.remove(), 300);
+      }, 3800);
+    }
+
+    function haversineKm(lat1, lon1, lat2, lon2) {
+      const R = 6371;
+      const dLat = (lat2 - lat1) * Math.PI / 180;
+      const dLon = (lon2 - lon1) * Math.PI / 180;
+      const a = Math.sin(dLat / 2) ** 2 +
+                Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) *
+                Math.sin(dLon / 2) ** 2;
+      return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+    }
+
+    function latLonToNorm(lat, lon) {
+      const clampedLat = Math.max(-85.0511, Math.min(85.0511, lat));
+      const x = (lon + 180) / 360;
+      const sinLat = Math.sin(clampedLat * Math.PI / 180);
+      const y = 0.5 - Math.log((1 + sinLat) / (1 - sinLat)) / (4 * Math.PI);
+      return { x, y };
+    }
+
+    function findNearestAreaCityOffline(lat, lon) {
+      let best = `${lat.toFixed(2)}°, ${lon.toFixed(2)}°`;
+      let bestDist = Infinity;
+      for (const [area, city, cLat, cLon] of AREA_CITY_GAZETTEER) {
+        const d = haversineKm(lat, lon, cLat, cLon);
+        if (d < bestDist) {
+          bestDist = d;
+          best = d <= 35 ? `${area}, ${city}` : city;
+        }
+      }
+      return bestDist <= 220 ? best : `${lat.toFixed(2)}°, ${lon.toFixed(2)}°`;
+    }
+
+    function lerp(a, b, t) { return a + (b - a) * t; }
+
+    function formatTimeMMSS(sec) {
+      const s = Math.max(0, Math.round(sec));
+      return `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`;
+    }
+
+    function formatDurationMins(mins) {
+      const m = Math.max(1, Math.round(mins));
+      if (m < 60) return `${m}m`;
+      const h = Math.floor(m / 60);
+      const rem = m % 60;
+      if (h < 24) return rem > 0 ? `${h}h ${rem}m` : `${h}h`;
+      const d = Math.floor(h / 24);
+      const remH = h % 24;
+      return remH > 0 ? `${d}d ${remH}h` : `${d}d`;
+    }
+
+    function formatDateBadge(ts) {
+      const d = new Date(ts);
+      if (isNaN(d.getTime())) return '2026 RECAP';
+      return `${d.getFullYear()} RECAP • ${MONTH_NAMES[d.getMonth()]} ${String(d.getDate()).padStart(2, '0')}`;
+    }
+
+    /*************************************************************************
+     * SMART SHORT-DISTANCE PACING (Extra Time When Zoomed In on Local Routes)
+     *************************************************************************/
+    function getTripTimeWeight(trip) {
+      const km = Math.max(0.5, getEffectiveDistanceKm(trip));
+      const localBoost = km <= 35 ? 3.2 : km <= 120 ? 1.8 : 0.6;
+      return Math.pow(km, 0.32) + localBoost;
+    }
+
+    function getTimelineStateAtProgress(trips, tripProgress) {
+      if (trips.length === 0) {
+        return { activeIdx: -1, activeTrip: null, localFrac: 0, localKm: 0, currentTotalKm: 0 };
+      }
+
+      let totalWeight = 0;
+      for (let i = 0; i < trips.length; i++) totalWeight += getTripTimeWeight(trips[i]);
+
+      const clampedP = Math.max(0, Math.min(1, tripProgress));
+      const targetWeight = clampedP * totalWeight;
+
+      let accWeight = 0;
+      let accKm = 0;
+
+      for (let i = 0; i < trips.length; i++) {
+        const t = trips[i];
+        const w = getTripTimeWeight(t);
+        const effKm = getEffectiveDistanceKm(t);
+
+        if (targetWeight <= accWeight + w || i === trips.length - 1) {
+          const localFrac = w > 0 ? Math.max(0, Math.min(1, (targetWeight - accWeight) / w)) : 1;
+          const localKm = localFrac * effKm;
+          return {
+            activeIdx: i,
+            activeTrip: t,
+            localFrac,
+            localKm,
+            currentTotalKm: accKm + localKm
+          };
+        }
+        accWeight += w;
+        accKm += effKm;
+      }
+
+      const lastIdx = trips.length - 1;
+      const lastKm = getEffectiveDistanceKm(trips[lastIdx]);
+      return {
+        activeIdx: lastIdx,
+        activeTrip: trips[lastIdx],
+        localFrac: 1,
+        localKm: lastKm,
+        currentTotalKm: accKm
+      };
+    }
+
+    /*************************************************************************
+     * CURVED & REAL ROUTE GEOMETRY (Catmull-Rom Spline + Geodesic Arcs)
+     *************************************************************************/
+    function catmullRomSmooth(points, subdivisions = 8) {
+      if (points.length < 3) return points;
+      let pts = points;
+      if (pts.length > 60) {
+        const step = Math.ceil(pts.length / 60);
+        pts = pts.filter((_, i) => i === 0 || i === pts.length - 1 || i % step === 0);
+      }
+
+      const out = [];
+      for (let i = 0; i < pts.length - 1; i++) {
+        const p0 = pts[Math.max(0, i - 1)];
+        const p1 = pts[i];
+        const p2 = pts[i + 1];
+        const p3 = pts[Math.min(pts.length - 1, i + 2)];
+
+        for (let s = 0; s < subdivisions; s++) {
+          const t = s / subdivisions;
+          const t2 = t * t;
+          const t3 = t2 * t;
+          const lat = 0.5 * ((2 * p1.lat) + (-p0.lat + p2.lat) * t +
+            (2 * p0.lat - 5 * p1.lat + 4 * p2.lat - p3.lat) * t2 +
+            (-p0.lat + 3 * p1.lat - 3 * p2.lat + p3.lat) * t3);
+          const lon = 0.5 * ((2 * p1.lon) + (-p0.lon + p2.lon) * t +
+            (2 * p0.lon - 5 * p1.lon + 4 * p2.lon - p3.lon) * t2 +
+            (-p0.lon + 3 * p1.lon - 3 * p2.lon + p3.lon) * t3);
+          out.push({ lat, lon, time: lerp(p1.time, p2.time, t) });
+        }
+      }
+      out.push(pts[pts.length - 1]);
+      return out;
+    }
+
+    function generateCurvedArc(pStart, pEnd, steps = 48) {
+      const out = [];
+      const dx = pEnd.lon - pStart.lon;
+      const dy = pEnd.lat - pStart.lat;
+      const distDeg = Math.hypot(dx, dy);
+      const curveOffset = Math.max(0.015, Math.min(4.2, distDeg * 0.22));
+      const nx = -dy / (distDeg || 1);
+      const ny = dx / (distDeg || 1);
+      const midLat = (pStart.lat + pEnd.lat) / 2 + ny * curveOffset;
+      const midLon = (pStart.lon + pEnd.lon) / 2 + nx * curveOffset;
+
+      for (let i = 0; i <= steps; i++) {
+        const t = i / steps;
+        const lat = (1 - t) ** 2 * pStart.lat + 2 * (1 - t) * t * midLat + t ** 2 * pEnd.lat;
+        const lon = (1 - t) ** 2 * pStart.lon + 2 * (1 - t) * t * midLon + t ** 2 * pEnd.lon;
+        out.push({ lat, lon, time: lerp(pStart.time, pEnd.time, t) });
+      }
+      return out;
+    }
+
+    function enrichPoints(rawPoints) {
+      let cumKm = 0;
+      return rawPoints.map((p, i) => {
+        if (i > 0) cumKm += haversineKm(rawPoints[i - 1].lat, rawPoints[i - 1].lon, p.lat, p.lon);
+        const norm = latLonToNorm(p.lat, p.lon);
+        return { ...p, x: norm.x, y: norm.y, cumKm };
+      });
+    }
+
+    function buildTripObject(rawPoints, idx, overrides = {}) {
+      let approxKm = 0;
+      for (let i = 1; i < rawPoints.length; i++) {
+        approxKm += haversineKm(rawPoints[i - 1].lat, rawPoints[i - 1].lon, rawPoints[i].lat, rawPoints[i].lon);
+      }
+
+      const isFlight = overrides.mode === 'flight' || (approxKm > 450 && rawPoints.length <= 6);
+      let curvedPoints;
+      if (isFlight || rawPoints.length <= 2) {
+        curvedPoints = generateCurvedArc(rawPoints[0], rawPoints[rawPoints.length - 1], 48);
+      } else {
+        curvedPoints = catmullRomSmooth(rawPoints, 6);
+      }
+
+      const enriched = enrichPoints(curvedPoints);
+      const totalKm = enriched[enriched.length - 1].cumKm;
+      const first = enriched[0];
+      const last = enriched[enriched.length - 1];
+
+      const rawDurMins = (last.time - first.time) / 60000;
+      const estimatedMins = isFlight
+        ? Math.max(45, (totalKm / 720) * 60 + 30)
+        : Math.max(10, (totalKm / 52) * 60);
+      const durationMins = overrides.durationMins ?? (rawDurMins >= 2 && rawDurMins <= 48 * 60 ? rawDurMins : estimatedMins);
+
+      return {
+        id: `trip_${idx}_${first.time}`,
+        fromLabel: overrides.fromLabel || findNearestAreaCityOffline(first.lat, first.lon),
+        toLabel: overrides.toLabel || findNearestAreaCityOffline(last.lat, last.lon),
+        mode: isFlight ? 'flight' : 'drive',
+        year: new Date(first.time).getFullYear(),
+        startTime: first.time,
+        endTime: last.time,
+        distanceKm: totalKm,
+        durationMins: Math.round(durationMins),
+        color: NEON_PALETTE[idx % NEON_PALETTE.length],
+        enabled: true,
+        points: enriched,
+        _effPoints: enriched,
+        _effKm: totalKm
+      };
+    }
+
+    /*************************************************************************
+     * GOOGLE MAPS TIMELINE.JSON PARSER (All 3 Formats)
+     *************************************************************************/
+    function parseLatLngString(str) {
+      if (!str || typeof str !== 'string') return null;
+      const cleaned = str.replace(/geo:/i, '').replace(/°/g, '').trim();
+      const parts = cleaned.split(',');
+      if (parts.length < 2) return null;
+      const lat = parseFloat(parts[0]);
+      const lon = parseFloat(parts[1]);
+      return (Number.isFinite(lat) && Number.isFinite(lon) && Math.abs(lat) <= 90 && Math.abs(lon) <= 180)
+        ? { lat, lon } : null;
+    }
+
+    function parseE7Object(obj) {
+      if (!obj) return null;
+      const latE7 = obj.latitudeE7 ?? obj.latE7;
+      const lngE7 = obj.longitudeE7 ?? obj.lngE7;
+      return (Number.isFinite(latE7) && Number.isFinite(lngE7))
+        ? { lat: latE7 / 1e7, lon: lngE7 / 1e7 } : null;
+    }
+
+    function parseTimestamp(val) {
+      if (!val) return null;
+      if (typeof val === 'number') return val;
+      if (/^\d+$/.test(String(val))) return Number(val);
+      const t = Date.parse(val);
+      return Number.isFinite(t) ? t : null;
+    }
+
+    function parseGoogleTimelineJSON(data) {
+      const rawPoints = [];
+
+      if (Array.isArray(data.semanticSegments)) {
+        for (const seg of data.semanticSegments) {
+          const tStart = parseTimestamp(seg.startTime);
+          const tEnd = parseTimestamp(seg.endTime) || tStart;
+          if (Array.isArray(seg.timelinePath) && seg.timelinePath.length > 0) {
+            for (const p of seg.timelinePath) {
+              const c = parseLatLngString(p.point);
+              const t = parseTimestamp(p.time) || tStart;
+              if (c && t) rawPoints.push({ ...c, time: t });
+            }
+          } else if (seg.activity) {
+            const s = parseLatLngString(seg.activity.start?.latLng);
+            const e = parseLatLngString(seg.activity.end?.latLng);
+            if (s && tStart) rawPoints.push({ ...s, time: tStart });
+            if (e && tEnd) rawPoints.push({ ...e, time: tEnd });
+          } else if (seg.visit?.topCandidate?.placeLocation?.latLng) {
+            const v = parseLatLngString(seg.visit.topCandidate.placeLocation.latLng);
+            if (v && tStart) rawPoints.push({ ...v, time: tStart });
+          }
+        }
+      }
+
+      if (Array.isArray(data.locations)) {
+        for (const loc of data.locations) {
+          const c = parseE7Object(loc);
+          const t = parseTimestamp(loc.timestamp || loc.timestampMs);
+          if (c && t) rawPoints.push({ ...c, time: t });
+        }
+      }
+
+      if (Array.isArray(data.timelineObjects)) {
+        for (const obj of data.timelineObjects) {
+          if (obj.activitySegment) {
+            const act = obj.activitySegment;
+            const tStart = parseTimestamp(act.duration?.startTimestamp || act.duration?.startTimestampMs);
+            const tEnd = parseTimestamp(act.duration?.endTimestamp || act.duration?.endTimestampMs) || tStart;
+            const s = parseE7Object(act.startLocation);
+            const e = parseE7Object(act.endLocation);
+            if (s && tStart) rawPoints.push({ ...s, time: tStart });
+            const wps = act.waypointPath?.waypoints || act.simplifiedRawPath?.points;
+            if (Array.isArray(wps)) {
+              wps.forEach((wp, idx) => {
+                const c = parseE7Object(wp);
+                if (c && tStart && tEnd) {
+                  rawPoints.push({ ...c, time: lerp(tStart, tEnd, (idx + 1) / (wps.length + 1)) });
+                }
+              });
+            }
+            if (e && tEnd) rawPoints.push({ ...e, time: tEnd });
+          } else if (obj.placeVisit?.location) {
+            const c = parseE7Object(obj.placeVisit.location);
+            const t = parseTimestamp(obj.placeVisit.duration?.startTimestamp || obj.placeVisit.duration?.startTimestampMs);
+            if (c && t) rawPoints.push({ ...c, time: t });
+          }
+        }
+      }
+
+      if (rawPoints.length < 2) throw new Error('No valid location points found in this JSON file.');
+      rawPoints.sort((a, b) => a.time - b.time);
+
+      const TIME_GAP_MS = 4 * 60 * 60 * 1000;
+      const trips = [];
+      let current = [rawPoints[0]];
+
+      for (let i = 1; i < rawPoints.length; i++) {
+        const prev = rawPoints[i - 1];
+        const curr = rawPoints[i];
+        const dt = curr.time - prev.time;
+        const dist = haversineKm(prev.lat, prev.lon, curr.lat, curr.lon);
+        if (dt <= TIME_GAP_MS && dist < 0.04) continue;
+        if (dt > TIME_GAP_MS) {
+          if (current.length >= 2) trips.push(buildTripObject(current, trips.length));
+          current = [curr];
+        } else {
+          current.push(curr);
+        }
+      }
+      if (current.length >= 2) trips.push(buildTripObject(current, trips.length));
+      return trips.filter(t => t.distanceKm >= 0.4);
+    }
+
+    /*************************************************************************
+     * BUILT-IN 2026 INDIA DEMO DATASET
+     *************************************************************************/
+    function makeTimedPoints(coords, startIso, durationMins) {
+      const startMs = Date.parse(startIso);
+      const durMs = durationMins * 60000;
+      return coords.map(([lat, lon], i) => ({
+        lat, lon,
+        time: startMs + (i / Math.max(1, coords.length - 1)) * durMs
+      }));
+    }
+
+    function loadDemoTrips() {
+      state.enrichmentRunId++;
+      resetEnrichmentButtons();
+      const defs = [
+        {
+          fromLabel: 'Navuluru, Mangalagiri', toLabel: 'Benz Circle, Vijayawada',
+          date: '2026-01-18T08:15:00Z', mins: 34, mode: 'drive',
+          coords: [[16.4307, 80.5625], [16.4580, 80.5920], [16.4890, 80.6210], [16.5062, 80.6480]]
+        },
+        {
+          fromLabel: 'Bandra West, Mumbai', toLabel: 'Khandala Ghat, Lonavala',
+          date: '2026-02-22T06:30:00Z', mins: 125, mode: 'drive',
+          coords: [[19.0596, 72.8295], [19.0330, 73.0297], [18.9200, 73.1750], [18.7850, 73.3200], [18.7569, 73.3770]]
+        },
+        {
+          fromLabel: 'Koramangala, Bengaluru', toLabel: 'Nandi Hills, Chikkaballapur',
+          date: '2026-04-11T05:15:00Z', mins: 95, mode: 'drive',
+          coords: [[12.9352, 77.6245], [13.0650, 77.5950], [13.2100, 77.6600], [13.3702, 77.6835]]
+        },
+        {
+          fromLabel: 'Hitech City, Hyderabad', toLabel: 'Baga Beach, North Goa',
+          date: '2026-07-04T06:00:00Z', mins: 75, mode: 'flight',
+          coords: [[17.4435, 78.3772], [15.5553, 73.7517]]
+        },
+        {
+          fromLabel: 'Bandra West, Mumbai', toLabel: 'Pink City, Jaipur',
+          date: '2026-10-19T09:30:00Z', mins: 110, mode: 'flight',
+          coords: [[19.0596, 72.8295], [26.9124, 75.7873]]
+        },
+        {
+          fromLabel: 'Pink City, Jaipur', toLabel: 'Connaught Place, New Delhi',
+          date: '2026-12-06T07:00:00Z', mins: 285, mode: 'drive',
+          coords: [[26.9124, 75.7873], [27.4600, 76.1600], [28.0500, 76.6200], [28.4950, 77.0895], [28.6315, 77.2167]]
+        }
+      ];
+
+      state.allTrips = defs.map((d, idx) =>
+        buildTripObject(makeTimedPoints(d.coords, d.date, d.mins), idx, {
+          fromLabel: d.fromLabel,
+          toLabel: d.toLabel,
+          mode: d.mode,
+          durationMins: d.mins
+        })
+      );
+
+      els.fileStatusBadge.textContent = 'Demo 2026 Loaded';
+      els.titleInput.value = '2026 TRAVEL TIMELINE';
+      state.title = '2026 TRAVEL TIMELINE';
+      populateYearDropdown();
+      applyFiltersAndReset();
+      showToast('Loaded 2026 India Demo with real areas, curved routes & Zoomer View!', 'success');
+    }
+
+    /*************************************************************************
+     * HYBRID CLOUD: AUTO-RENDER 3x OSRM ROUTING & 5x CLOUD GEOCODER
+     *************************************************************************/
+    async function fetchRealRoadRoutesOSRM(isAuto = false, runId = state.enrichmentRunId) {
+      const groundTrips = state.filteredTrips.filter(t => t.mode !== 'flight' && t.distanceKm <= 450);
+      if (groundTrips.length === 0) {
+        if (isAuto) {
+          els.fetchOsrmBtn.className = ENRICH_BTN_DONE;
+          els.fetchOsrmText.textContent = '✓ Done -- 0 Road Routes Needed';
+        } else {
+          showToast('No ground trips under 450 km to route via OSRM.', 'info');
+        }
+        return;
+      }
+
+      els.fetchOsrmBtn.className = ENRICH_BTN_BASE_OSRM;
+      els.fetchOsrmBtn.disabled = true;
+      els.osrmProgressTrack.classList.remove('hidden');
+      els.osrmProgressBar.style.width = '5%';
+      els.fetchOsrmText.textContent = `Snapping 0 / ${groundTrips.length}...`;
+      let updated = 0;
+      let done = 0;
+
+      const routeOne = async trip => {
+        if (runId !== state.enrichmentRunId) return;
+        const p0 = trip.points[0];
+        const p1 = trip.points[trip.points.length - 1];
+        const key = `${p0.lat.toFixed(4)},${p0.lon.toFixed(4)}->${p1.lat.toFixed(4)},${p1.lon.toFixed(4)}`;
+
+        let cached = state.osrmCache.get(key);
+        if (!cached) {
+          try {
+            const url = `https://router.project-osrm.org/route/v1/driving/${p0.lon},${p0.lat};${p1.lon},${p1.lat}?overview=full&geometries=geojson`;
+            const res = await fetch(url);
+            if (res.ok) {
+              const json = await res.json();
+              if (json.routes?.[0]?.geometry?.coordinates?.length >= 2) {
+                cached = {
+                  coords: json.routes[0].geometry.coordinates.map(([lon, lat]) => ({ lat, lon })),
+                  duration: json.routes[0].duration || null
+                };
+                state.osrmCache.set(key, cached);
+              }
+            }
+          } catch { /* ignore */ }
+        }
+
+        if (runId !== state.enrichmentRunId) return;
+        if (cached && cached.coords?.length >= 2) {
+          if (cached.duration) {
+            trip.durationMins = Math.max(5, Math.round(cached.duration / 60));
+          }
+          const timed = cached.coords.map((c, idx) => ({
+            lat: c.lat,
+            lon: c.lon,
+            time: lerp(trip.startTime, trip.endTime, idx / (cached.coords.length - 1))
+          }));
+          trip.points = enrichPoints(timed);
+          trip.distanceKm = trip.points[trip.points.length - 1].cumKm;
+          updated++;
+        }
+        done++;
+        els.fetchOsrmText.textContent = `Snapping ${done} / ${groundTrips.length}...`;
+        els.osrmProgressBar.style.width = `${Math.round((done / groundTrips.length) * 100)}%`;
+      };
+
+      try {
+        for (let i = 0; i < groundTrips.length; i += 3) {
+          if (runId !== state.enrichmentRunId) return;
+          await Promise.all(groundTrips.slice(i, i + 3).map(routeOne));
+          // Live re-render map after each batch so curves appear in real time
+          if (runId === state.enrichmentRunId) {
+            refreshEffectiveTripCache();
+            renderFrame();
+          }
+        }
+        if (runId !== state.enrichmentRunId) return;
+        persistCaches();
+        applyFiltersAndReset();
+        els.fetchOsrmBtn.className = ENRICH_BTN_DONE;
+        els.fetchOsrmText.textContent = `✓ Done -- ${updated}/${groundTrips.length} Routes Snapped`;
+        els.osrmProgressTrack.classList.add('hidden');
+        if (!isAuto) showToast(`Snapped ${updated} of ${groundTrips.length} trips to real highways!`, 'success');
+      } catch {
+        if (runId === state.enrichmentRunId) {
+          els.fetchOsrmText.textContent = 'Snap Routes to Real Highways (OSRM)';
+          els.osrmProgressTrack.classList.add('hidden');
+          if (!isAuto) showToast('OSRM routing partially completed or offline.', 'info');
+        }
+      } finally {
+        if (runId === state.enrichmentRunId) {
+          els.fetchOsrmBtn.disabled = false;
+        }
+      }
+    }
+
+    async function cloudReverseGeocode(lat, lon) {
+      const key = `${lat.toFixed(3)},${lon.toFixed(3)}`;
+      if (state.geocodeCache.has(key)) return state.geocodeCache.get(key);
+
+      let label = '';
+
+      try {
+        const res = await fetch(`https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${lat}&longitude=${lon}&localityLanguage=en`);
+        if (res.ok) {
+          const j = await res.json();
+          const area = j.locality || '';
+          const city = j.city || j.principalSubdivision || '';
+          if (area && city && area.toLowerCase() !== city.toLowerCase()) label = `${area}, ${city}`;
+          else label = area || city;
+        }
+      } catch { /* fallback */ }
+
+      if (!label) {
+        try {
+          const res = await fetch(`https://photon.komoot.io/reverse?lat=${lat}&lon=${lon}`);
+          if (res.ok) {
+            const j = await res.json();
+            const p = j.features?.[0]?.properties || {};
+            const area = p.district || p.suburb || p.locality || p.name || '';
+            const city = p.city || p.county || p.state || '';
+            if (area && city && area.toLowerCase() !== city.toLowerCase()) label = `${area}, ${city}`;
+            else label = area || city;
+          }
+        } catch { /* fallback */ }
+      }
+
+      if (!label) {
+        try {
+          const res = await fetch(`https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=${lat}&lon=${lon}&zoom=14`, {
+            headers: { 'Accept': 'application/json' }
+          });
+          if (res.ok) {
+            const j = await res.json();
+            const a = j.address || {};
+            const area = a.suburb || a.neighbourhood || a.village || a.town || a.locality || a.hamlet || '';
+            const city = a.city || a.state_district || a.town || a.county || '';
+            if (area && city && area.toLowerCase() !== city.toLowerCase()) label = `${area}, ${city}`;
+            else label = area || city || j.name || '';
+          }
+        } catch { /* keep offline */ }
+      }
+
+      if (label) state.geocodeCache.set(key, label);
+      return label;
+    }
+
+    async function resolveRealAreaNamesOSM(isAuto = false, runId = state.enrichmentRunId) {
+      const trips = state.filteredTrips;
+      if (trips.length === 0) {
+        if (!isAuto) showToast('No active trips to resolve.', 'error');
+        return;
+      }
+
+      els.resolveAreasBtn.className = ENRICH_BTN_BASE_AREA;
+      els.resolveAreasBtn.disabled = true;
+      els.areaProgressTrack.classList.remove('hidden');
+      els.areaProgressBar.style.width = '5%';
+      let resolved = 0;
+
+      const jobs = [];
+      trips.forEach(t => {
+        jobs.push({ trip: t, which: 'from', pt: t.points[0] });
+        jobs.push({ trip: t, which: 'to', pt: t.points[t.points.length - 1] });
+      });
+      els.resolveAreasText.textContent = `Detecting 0 / ${jobs.length}...`;
+
+      try {
+        let done = 0;
+        for (let i = 0; i < jobs.length; i += 5) {
+          if (runId !== state.enrichmentRunId) return;
+          await Promise.all(jobs.slice(i, i + 5).map(async job => {
+            if (runId !== state.enrichmentRunId) return;
+            const lbl = await cloudReverseGeocode(job.pt.lat, job.pt.lon);
+            if (runId !== state.enrichmentRunId) return;
+            if (lbl) {
+              if (job.which === 'from') job.trip.fromLabel = lbl;
+              else job.trip.toLabel = lbl;
+              resolved++;
+            }
+            done++;
+            els.resolveAreasText.textContent = `Detecting ${done} / ${jobs.length}...`;
+            els.areaProgressBar.style.width = `${Math.round((done / jobs.length) * 100)}%`;
+          }));
+          // Live re-render map labels after each batch
+          if (runId === state.enrichmentRunId) renderFrame();
+        }
+        if (runId !== state.enrichmentRunId) return;
+        persistCaches();
+        renderTripList(getYearAndDistTrips());
+        renderFrame();
+        els.resolveAreasBtn.className = ENRICH_BTN_DONE;
+        els.resolveAreasText.textContent = `✓ Done -- ${resolved}/${jobs.length} Places Detected`;
+        els.areaProgressTrack.classList.add('hidden');
+        if (!isAuto) showToast(`Detected authentic Area + City names for ${resolved} endpoints!`, 'success');
+      } catch {
+        if (runId === state.enrichmentRunId) {
+          els.resolveAreasText.textContent = 'Auto-Detect Real Area & City Names';
+          els.areaProgressTrack.classList.add('hidden');
+          if (!isAuto) showToast('Cloud geocoding partially completed. Offline area names kept.', 'info');
+        }
+      } finally {
+        if (runId === state.enrichmentRunId) {
+          els.resolveAreasBtn.disabled = false;
+        }
+      }
+    }
+
+    function autoEnrichUploadedTrips() {
+      const runId = ++state.enrichmentRunId;
+      Promise.all([
+        fetchRealRoadRoutesOSRM(true, runId),
+        resolveRealAreaNamesOSM(true, runId)
+      ]);
+    }
+
+    /*************************************************************************
+     * FILTERING, CACHED PRIVACY TRIM & VERIFY TRIPS UI
+     *************************************************************************/
+    function refreshEffectiveTripCache() {
+      for (const trip of state.allTrips) {
+        if (!state.privacyTrim || trip.distanceKm <= 5) {
+          trip._effPoints = trip.points;
+          trip._effKm = trip.distanceKm;
+        } else {
+          const trimmed = trip.points.filter(p => p.cumKm >= 1.5 && p.cumKm <= trip.distanceKm - 1.5);
+          if (trimmed.length >= 2) {
+            trip._effPoints = trimmed;
+            trip._effKm = Math.max(0.5, trimmed[trimmed.length - 1].cumKm - trimmed[0].cumKm);
+          } else {
+            trip._effPoints = trip.points;
+            trip._effKm = trip.distanceKm;
+          }
+        }
+      }
+    }
+
+    function getEffectivePoints(trip) {
+      return trip._effPoints || trip.points;
+    }
+
+    function getEffectiveDistanceKm(trip) {
+      return trip._effKm ?? trip.distanceKm;
+    }
+
+    function getYearAndDistTrips() {
+      return state.allTrips.filter(t => {
+        if (state.yearFilter !== 'ALL' && String(t.year) !== state.yearFilter) return false;
+        if (getEffectiveDistanceKm(t) < state.minDistKm) return false;
+        return true;
+      });
+    }
+
+    function populateYearDropdown() {
+      const years = [...new Set(state.allTrips.map(t => t.year))].sort((a, b) => b - a);
+      els.yearSelect.innerHTML = '<option value="ALL">All Years</option>';
+      years.forEach(y => {
+        const opt = document.createElement('option');
+        opt.value = String(y);
+        opt.textContent = String(y);
+        els.yearSelect.appendChild(opt);
+      });
+      state.yearFilter = years.includes(2026) ? '2026' : 'ALL';
+      els.yearSelect.value = state.yearFilter;
+    }
+
+    function applyFiltersAndReset() {
+      refreshEffectiveTripCache();
+      const matching = getYearAndDistTrips();
+      state.filteredTrips = matching.filter(t => t.enabled);
+      renderTripList(matching);
+      state.camInitialized = false;
+      renderFrame();
+      preloadBaseMapInBackground();
+    }
+
+    function renderTripList(matching) {
+      const totalKm = state.filteredTrips.reduce((acc, t) => acc + getEffectiveDistanceKm(t), 0);
+      const totalMins = state.filteredTrips.reduce((acc, t) => acc + t.durationMins, 0);
+      els.statTrips.textContent = String(state.filteredTrips.length);
+      els.statKm.textContent = `${Math.round(totalKm).toLocaleString()} km`;
+      els.statTime.textContent = formatDurationMins(totalMins);
+
+      if (matching.length === 0) {
+        els.tripListContainer.innerHTML = `<div class="text-center py-8 text-xs text-slate-500 dark:text-slate-400">No trips match your current year &amp; distance filter.</div>`;
+        return;
+      }
+
+      els.tripListContainer.innerHTML = '';
+      matching.forEach(trip => {
+        const effKm = getEffectiveDistanceKm(trip);
+        const card = document.createElement('div');
+        card.className = 'p-3 rounded-2xl bg-white/85 dark:bg-slate-900/60 border border-slate-200/80 dark:border-slate-800 space-y-2';
+        card.innerHTML = `
+          <div class="flex items-center gap-2">
+            <input type="checkbox" ${trip.enabled ? 'checked' : ''} class="trip-toggle w-4 h-4 rounded accent-sky-500 shrink-0 cursor-pointer" />
+            <input type="color" value="${escapeHtml(trip.color)}" title="Route neon color" class="trip-color w-6 h-6 rounded-lg border-0 bg-transparent cursor-pointer shrink-0" />
+            <input type="text" value="${escapeHtml(trip.fromLabel)}" class="from-input flex-1 min-w-0 text-xs font-bold bg-transparent border-b border-transparent hover:border-slate-400 focus:border-sky-500 focus:outline-none" />
+            <span class="text-sky-500 text-xs font-bold shrink-0">→</span>
+            <input type="text" value="${escapeHtml(trip.toLabel)}" class="to-input flex-1 min-w-0 text-xs font-bold bg-transparent border-b border-transparent hover:border-slate-400 focus:border-sky-500 focus:outline-none" />
+            <button type="button" title="Remove trip" class="del-btn p-1 text-slate-400 hover:text-rose-500 transition">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+            </button>
+          </div>
+          <div class="flex flex-wrap items-center justify-between gap-2 pl-6 text-[11px] text-slate-500 dark:text-slate-400">
+            <span class="font-mono">${new Date(trip.startTime).toLocaleDateString('en-IN', { day: '2-digit', month: 'short', year: 'numeric' })} · ${trip.mode === 'flight' ? '✈ Flight' : '🚗 Road'}</span>
+            <div class="flex items-center gap-2">
+              <label class="inline-flex items-center gap-1 font-mono">
+                <input type="number" min="1" step="1" value="${Math.round(effKm)}" class="km-input w-16 px-1.5 py-0.5 rounded bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-right font-bold text-slate-700 dark:text-slate-200" />
+                <span>km</span>
+              </label>
+              <label class="inline-flex items-center gap-1 font-mono">
+                <input type="number" min="1" step="5" value="${Math.round(trip.durationMins)}" class="min-input w-14 px-1.5 py-0.5 rounded bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-right font-bold text-slate-700 dark:text-slate-200" />
+                <span>min</span>
+              </label>
+            </div>
+          </div>
+        `;
+        card.querySelector('.trip-toggle').addEventListener('change', e => { trip.enabled = e.target.checked; applyFiltersAndReset(); });
+        card.querySelector('.trip-color').addEventListener('input', e => { trip.color = e.target.value; renderFrame(); });
+        card.querySelector('.from-input').addEventListener('input', e => { trip.fromLabel = e.target.value; renderFrame(); });
+        card.querySelector('.to-input').addEventListener('input', e => { trip.toLabel = e.target.value; renderFrame(); });
+        card.querySelector('.km-input').addEventListener('change', e => {
+          const v = Math.max(0.5, Number(e.target.value) || trip.distanceKm);
+          trip.distanceKm = v;
+          applyFiltersAndReset();
+        });
+        card.querySelector('.min-input').addEventListener('change', e => {
+          const v = Math.max(1, Number(e.target.value) || trip.durationMins);
+          trip.durationMins = v;
+          applyFiltersAndReset();
+        });
+        card.querySelector('.del-btn').addEventListener('click', () => {
+          state.allTrips = state.allTrips.filter(t => t.id !== trip.id);
+          applyFiltersAndReset();
+        });
+        els.tripListContainer.appendChild(card);
+      });
+    }
+
+    /*************************************************************************
+     * ZERO-BLACK-FRAME IMAGEBITMAP + PROTECTED-BASE LRU TILE ENGINE (650)
+     *************************************************************************/
+    const CARTO_SUBDOMAINS = ['a', 'b', 'c', 'd'];
+
+    function getTileUrl(layer, z, x, y) {
+      if (layer === 'dark') {
+        const sub = CARTO_SUBDOMAINS[Math.abs(x + y) % 4];
+        return `https://${sub}.basemaps.cartocdn.com/dark_all/${z}/${x}/${y}.png`;
+      }
+      if (layer === 'labels') {
+        return `https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/${z}/${y}/${x}`;
+      }
+      return `https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/${z}/${y}/${x}`;
+    }
+
+    function evictTileCacheLRU() {
+      if (state.tileCache.size <= MAX_TILE_CACHE_SIZE) return;
+      for (const [k, entry] of state.tileCache.entries()) {
+        if (state.tileCache.size <= MAX_TILE_CACHE_SIZE) break;
+        if (entry.z <= 6) continue;
+        if (entry.img && typeof entry.img.close === 'function') {
+          try { entry.img.close(); } catch { /* ignore */ }
+        }
+        state.tileCache.delete(k);
+      }
+    }
+
+    function loadTileViaImageFallback(url, entry, resolvePromise) {
+      const img = new Image();
+      img.crossOrigin = 'anonymous';
+      img.decoding = 'async';
+      img.onload = () => {
+        entry.img = img;
+        entry.status = 'loaded';
+        resolvePromise(entry);
+        if (!state.isPlaying && !state.isExporting) renderFrame();
+      };
+      img.onerror = () => {
+        entry.status = 'error';
+        resolvePromise(entry);
+      };
+      img.src = url;
+    }
+
+    function getTile(layer, z, x, y) {
+      const maxTile = Math.pow(2, z);
+      if (y < 0 || y >= maxTile) return null;
+      const wx = ((x % maxTile) + maxTile) % maxTile;
+      const key = `${layer}/${z}/${wx}/${y}`;
+
+      if (state.tileCache.has(key)) {
+        const existing = state.tileCache.get(key);
+        state.tileCache.delete(key);
+        state.tileCache.set(key, existing);
+        return existing;
+      }
+
+      let resolvePromise;
+      const promise = new Promise(r => { resolvePromise = r; });
+      const entry = { img: null, status: 'loading', promise, z };
+      state.tileCache.set(key, entry);
+      evictTileCacheLRU();
+
+      const url = getTileUrl(layer, z, wx, y);
+
+      if (SUPPORTS_IMAGE_BITMAP) {
+        fetch(url, { mode: 'cors', cache: 'force-cache' })
+          .then(res => {
+            if (!res.ok) throw new Error('HTTP ' + res.status);
+            return res.blob();
+          })
+          .then(blob => createImageBitmap(blob))
+          .then(bitmap => {
+            entry.img = bitmap;
+            entry.status = 'loaded';
+            resolvePromise(entry);
+            if (!state.isPlaying && !state.isExporting) renderFrame();
+          })
+          .catch(() => loadTileViaImageFallback(url, entry, resolvePromise));
+      } else {
+        loadTileViaImageFallback(url, entry, resolvePromise);
+      }
+
+      return entry;
+    }
+
+    function drawTileWithFallback(targetCtx, layer, z, tx, ty, dx, dy, tilePx) {
+      const entry = getTile(layer, z, tx, ty);
+      if (entry && entry.status === 'loaded' && entry.img) {
+        targetCtx.drawImage(entry.img, dx, dy, tilePx + 0.8, tilePx + 0.8);
+        return;
+      }
+      for (let dz = 1; z - dz >= 2; dz++) {
+        const pz = z - dz;
+        const factor = Math.pow(2, dz);
+        const ptx = Math.floor(tx / factor);
+        const pty = Math.floor(ty / factor);
+        const maxP = Math.pow(2, pz);
+        const wptx = ((ptx % maxP) + maxP) % maxP;
+        const pEntry = state.tileCache.get(`${layer}/${pz}/${wptx}/${pty}`);
+        if (pEntry && pEntry.status === 'loaded' && pEntry.img) {
+          const subX = ((tx % factor) + factor) % factor;
+          const subY = ((ty % factor) + factor) % factor;
+          const srcSize = pEntry.img.width / factor;
+          targetCtx.drawImage(pEntry.img, subX * srcSize, subY * srcSize, srcSize, srcSize, dx, dy, tilePx + 0.8, tilePx + 0.8);
+          return;
+        }
+      }
+    }
+
+    function preloadBaseMapInBackground() {
+      if (state.filteredTrips.length === 0) return;
+      const bounds = computeBounds(state.filteredTrips, els.canvas.width, els.canvas.height);
+      const baseLayer = state.mapStyle === 'dark' ? 'dark' : 'satellite';
+      const layers = state.mapStyle === 'hybrid' ? [baseLayer, 'labels'] : [baseLayer];
+
+      for (const layer of layers) {
+        for (let z = 3; z <= 6; z++) {
+          const numTiles = Math.pow(2, z);
+          const cxTile = Math.floor(bounds.cx * numTiles);
+          const cyTile = Math.floor(bounds.cy * numTiles);
+          for (let dx = -1; dx <= 1; dx++) {
+            for (let dy = -1; dy <= 1; dy++) {
+              getTile(layer, z, cxTile + dx, cyTile + dy);
+            }
+          }
+        }
+      }
+    }
+
+    async function ensureTilesLoadedForCam(cam, W, H) {
+      const z = Math.max(2, Math.min(15, Math.round(cam.zoom)));
+      const numTiles = Math.pow(2, z);
+      const worldSize = 256 * Math.pow(2, cam.zoom);
+      const tilePx = worldSize / numTiles;
+      const sx0 = Math.floor(cam.x * numTiles - (W / 2) / tilePx) - 1;
+      const sx1 = Math.ceil(cam.x * numTiles + (W / 2) / tilePx) + 1;
+      const sy0 = Math.floor(cam.y * numTiles - (H / 2) / tilePx) - 1;
+      const sy1 = Math.ceil(cam.y * numTiles + (H / 2) / tilePx) + 1;
+
+      const baseLayer = state.mapStyle === 'dark' ? 'dark' : 'satellite';
+      const layers = state.mapStyle === 'hybrid' ? [baseLayer, 'labels'] : [baseLayer];
+
+      let pending = null;
+      for (const layer of layers) {
+        for (let tx = sx0; tx <= sx1; tx++) {
+          for (let ty = sy0; ty <= sy1; ty++) {
+            if (ty < 0 || ty >= numTiles) continue;
+            const entry = getTile(layer, z, tx, ty);
+            if (entry && entry.status === 'loading') {
+              if (!pending) pending = [];
+              pending.push(Promise.race([entry.promise, new Promise(r => setTimeout(r, 2200))]));
+            }
+          }
+        }
+      }
+      if (pending) await Promise.all(pending);
+    }
+
+    /*************************************************************************
+     * SMART ZOOMER CAMERA ENGINE (Deterministic + Smooth + Weighted Pacing)
+     *************************************************************************/
+    function computeBounds(trips, W = els.canvas.width, H = els.canvas.height) {
+      let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
+      for (const t of trips) {
+        for (const p of getEffectivePoints(t)) {
+          if (p.x < minX) minX = p.x;
+          if (p.x > maxX) maxX = p.x;
+          if (p.y < minY) minY = p.y;
+          if (p.y > maxY) maxY = p.y;
+        }
+      }
+      if (!Number.isFinite(minX)) return { cx: 0.71, cy: 0.45, zoom: 5 };
+      const cx = (minX + maxX) / 2;
+      const cy = (minY + maxY) / 2;
+      const spanX = Math.max(maxX - minX, 0.0005);
+      const spanY = Math.max(maxY - minY, 0.0005);
+      const zoomX = Math.log2((W * 0.76) / (spanX * 256));
+      const zoomY = Math.log2((H * 0.54) / (spanY * 256));
+      return { cx, cy, zoom: Math.max(2.6, Math.min(14.2, Math.min(zoomX, zoomY))) };
+    }
+
+    function computeCameraTargetAtProgress(progress, W = els.canvas.width, H = els.canvas.height) {
+      const trips = state.filteredTrips;
+      const fullBounds = computeBounds(trips, W, H);
+      if (trips.length === 0) return { x: 0.71, y: 0.45, zoom: 5, isFinale: false };
+
+      const finaleStart = Math.max(0.84, 1 - 3.2 / state.durationSec);
+      const isFinale = progress >= finaleStart && state.cameraMode !== 'overview';
+      const tripProgress = Math.min(1, progress / finaleStart);
+
+      if (state.cameraMode === 'overview' || isFinale) {
+        return { x: fullBounds.cx, y: fullBounds.cy, zoom: fullBounds.zoom, isFinale };
+      }
+
+      const tl = getTimelineStateAtProgress(trips, tripProgress);
+      const activeTrip = tl.activeTrip || trips[trips.length - 1];
+      const pts = getEffectivePoints(activeTrip);
+      const localKm = tl.localKm;
+      let leadPt = pts[0];
+
+      for (let j = 1; j < pts.length; j++) {
+        const s0 = pts[j - 1].cumKm - pts[0].cumKm;
+        const s1 = pts[j].cumKm - pts[0].cumKm;
+        if (localKm <= s1 || j === pts.length - 1) {
+          const frac = s1 > s0 ? Math.max(0, Math.min(1, (localKm - s0) / (s1 - s0))) : 1;
+          leadPt = { x: lerp(pts[j - 1].x, pts[j].x, frac), y: lerp(pts[j - 1].y, pts[j].y, frac) };
+          break;
+        }
+      }
+
+      const activeKm = getEffectiveDistanceKm(activeTrip);
+
+      if (state.cameraMode === 'follow') {
+        const z = activeKm < 30 ? 12.2 : activeKm < 150 ? 9.8 : 7.2;
+        return { x: leadPt.x, y: leadPt.y, zoom: z, isFinale: false };
+      }
+
+      const tripBounds = computeBounds([activeTrip], W, H);
+      let desiredZoom = tripBounds.zoom;
+      let tx = tripBounds.cx;
+      let ty = tripBounds.cy;
+
+      if (activeKm <= 30) {
+        desiredZoom = Math.max(11.4, Math.min(14.0, tripBounds.zoom + 0.5));
+        tx = lerp(tripBounds.cx, leadPt.x, 0.65);
+        ty = lerp(tripBounds.cy, leadPt.y, 0.65);
+      } else if (activeKm <= 120) {
+        desiredZoom = Math.max(9.2, Math.min(11.6, tripBounds.zoom + 0.3));
+        tx = lerp(tripBounds.cx, leadPt.x, 0.42);
+        ty = lerp(tripBounds.cy, leadPt.y, 0.42);
+      } else if (activeKm <= 450) {
+        desiredZoom = Math.max(6.8, Math.min(9.0, tripBounds.zoom));
+        tx = lerp(tripBounds.cx, leadPt.x, 0.25);
+        ty = lerp(tripBounds.cy, leadPt.y, 0.25);
+      } else {
+        desiredZoom = Math.max(4.8, Math.min(6.8, tripBounds.zoom));
+        tx = lerp(tripBounds.cx, leadPt.x, 0.15);
+        ty = lerp(tripBounds.cy, leadPt.y, 0.15);
+      }
+
+      return { x: tx, y: ty, zoom: desiredZoom, isFinale: false };
+    }
+
+    function buildDeterministicCameraPath(totalFrames, fps, W = els.canvas.width, H = els.canvas.height) {
+      const path = new Array(totalFrames);
+      const dt = 1 / fps;
+      const smooth = 1 - Math.exp(-3.4 * dt);
+      const first = computeCameraTargetAtProgress(0, W, H);
+      let cx = first.x, cy = first.y, cz = first.zoom;
+
+      for (let f = 0; f < totalFrames; f++) {
+        const p = f / Math.max(1, totalFrames - 1);
+        const tgt = computeCameraTargetAtProgress(p, W, H);
+        cx = lerp(cx, tgt.x, smooth);
+        cy = lerp(cy, tgt.y, smooth);
+        cz = lerp(cz, tgt.zoom, smooth);
+        path[f] = { x: cx, y: cy, zoom: cz, isFinale: tgt.isFinale };
+      }
+      return path;
+    }
+
+    /*************************************************************************
+     * CANVAS RENDERER (4-Pass Zero-ShadowBlur Neon + Sprites + 9:16 Glass HUD)
+     *************************************************************************/
+    function drawRoundedRect(c, x, y, w, h, r) {
+      c.beginPath();
+      c.moveTo(x + r, y);
+      c.arcTo(x + w, y, x + w, y + h, r);
+      c.arcTo(x + w, y + h, x, y + h, r);
+      c.arcTo(x, y + h, x, y, r);
+      c.arcTo(x, y, x + w, y, r);
+      c.closePath();
+    }
+
+    function renderFrame(dtSec = 0.016, forcedCam = null, pulseTimeMs = null, targetCtx = ctx, targetW = null, targetH = null) {
+      const W = targetW || targetCtx.canvas.width;
+      const H = targetH || targetCtx.canvas.height;
+      const scale = W / 720;
+      const trips = state.filteredTrips;
+
+      const finaleStart = Math.max(0.84, 1 - 3.2 / state.durationSec);
+      const tripProgress = Math.min(1, state.progress / finaleStart);
+      const tl = getTimelineStateAtProgress(trips, tripProgress);
+      const targetKm = tl.currentTotalKm;
+
+      let accMins = 0;
+      let activeTrip = tl.activeTrip;
+      let leadingPoint = null;
+      let activeDateMs = trips.length > 0 ? trips[0].startTime : Date.now();
+      let completedCount = 0;
+      const visitedPins = new Map();
+
+      for (let i = 0; i < trips.length; i++) {
+        const t = trips[i];
+        const pts = getEffectivePoints(t);
+
+        if (i < tl.activeIdx) {
+          completedCount++;
+          accMins += t.durationMins;
+          activeDateMs = t.endTime;
+          visitedPins.set(t.fromLabel, { x: pts[0].x, y: pts[0].y, color: t.color });
+          visitedPins.set(t.toLabel, { x: pts[pts.length - 1].x, y: pts[pts.length - 1].y, color: t.color });
+        } else if (i === tl.activeIdx) {
+          visitedPins.set(t.fromLabel, { x: pts[0].x, y: pts[0].y, color: t.color });
+          if (tl.localFrac >= 0.999) {
+            completedCount++;
+            accMins += t.durationMins;
+            activeDateMs = t.endTime;
+            leadingPoint = pts[pts.length - 1];
+            visitedPins.set(t.toLabel, { x: pts[pts.length - 1].x, y: pts[pts.length - 1].y, color: t.color });
+          } else {
+            accMins += t.durationMins * tl.localFrac;
+            leadingPoint = pts[0];
+            for (let j = 1; j < pts.length; j++) {
+              const s0 = pts[j - 1].cumKm - pts[0].cumKm;
+              const s1 = pts[j].cumKm - pts[0].cumKm;
+              if (tl.localKm <= s1 || j === pts.length - 1) {
+                const frac = s1 > s0 ? Math.max(0, Math.min(1, (tl.localKm - s0) / (s1 - s0))) : 1;
+                leadingPoint = {
+                  x: lerp(pts[j - 1].x, pts[j].x, frac),
+                  y: lerp(pts[j - 1].y, pts[j].y, frac),
+                  time: lerp(pts[j - 1].time, pts[j].time, frac)
+                };
+                activeDateMs = leadingPoint.time;
+                break;
+              }
+            }
+          }
+          break;
+        }
+      }
+
+      let camX, camY, camZoom, isFinale;
+      if (forcedCam) {
+        camX = forcedCam.x;
+        camY = forcedCam.y;
+        camZoom = forcedCam.zoom;
+        isFinale = forcedCam.isFinale;
+      } else {
+        const tgt = computeCameraTargetAtProgress(state.progress, W, H);
+        isFinale = tgt.isFinale;
+        if (!state.camInitialized) {
+          state.camX = tgt.x;
+          state.camY = tgt.y;
+          state.camZoom = tgt.zoom;
+          state.camInitialized = true;
+        } else {
+          const smooth = 1 - Math.exp(-3.4 * dtSec);
+          state.camX = lerp(state.camX, tgt.x, smooth);
+          state.camY = lerp(state.camY, tgt.y, smooth);
+          state.camZoom = lerp(state.camZoom, tgt.zoom, smooth);
+        }
+        camX = state.camX;
+        camY = state.camY;
+        camZoom = state.camZoom;
+      }
+
+      // 1. Base Background
+      targetCtx.fillStyle = '#060c18';
+      targetCtx.fillRect(0, 0, W, H);
+
+      const worldSize = 256 * Math.pow(2, camZoom);
+      const worldToScreen = (nx, ny) => ({
+        sx: (nx - camX) * worldSize + W / 2,
+        sy: (ny - camY) * worldSize + H / 2
+      });
+
+      // 2. Map Tiles (Satellite / Dark / Hybrid)
+      const tileZ = Math.max(2, Math.min(15, Math.round(camZoom)));
+      const numTiles = Math.pow(2, tileZ);
+      const tilePx = worldSize / numTiles;
+      const sx0 = Math.floor(camX * numTiles - (W / 2) / tilePx) - 1;
+      const sx1 = Math.ceil(camX * numTiles + (W / 2) / tilePx) + 1;
+      const sy0 = Math.floor(camY * numTiles - (H / 2) / tilePx) - 1;
+      const sy1 = Math.ceil(camY * numTiles + (H / 2) / tilePx) + 1;
+
+      const baseLayer = state.mapStyle === 'dark' ? 'dark' : 'satellite';
+      for (let tx = sx0; tx <= sx1; tx++) {
+        for (let ty = sy0; ty <= sy1; ty++) {
+          if (ty < 0 || ty >= numTiles) continue;
+          const dx = (tx / numTiles - camX) * worldSize + W / 2;
+          const dy = (ty / numTiles - camY) * worldSize + H / 2;
+          drawTileWithFallback(targetCtx, baseLayer, tileZ, tx, ty, dx, dy, tilePx);
+          if (state.mapStyle === 'hybrid') {
+            drawTileWithFallback(targetCtx, 'labels', tileZ, tx, ty, dx, dy, tilePx);
+          }
+        }
+      }
+
+      // 3. Cached Cinematic Dark Vignette
+      const cachedGrads = getCachedGradients(targetCtx, W, H);
+      targetCtx.fillStyle = cachedGrads.vignette;
+      targetCtx.fillRect(0, 0, W, H);
+
+      // 4. 4-Pass Zero-ShadowBlur Layered Neon Curved Routes
+      for (let i = 0; i <= tl.activeIdx && i < trips.length; i++) {
+        const trip = trips[i];
+        const pts = getEffectivePoints(trip);
+        if (pts.length < 2) continue;
+
+        const isFull = i < tl.activeIdx || tl.localFrac >= 0.999;
+        const localLimit = tl.localKm;
+        const screenPts = [];
+
+        for (let j = 0; j < pts.length; j++) {
+          const p = pts[j];
+          const pKm = p.cumKm - pts[0].cumKm;
+          if (isFull || pKm <= localLimit) {
+            screenPts.push(worldToScreen(p.x, p.y));
+          } else {
+            if (j > 0) {
+              const prev = pts[j - 1];
+              const prevKm = prev.cumKm - pts[0].cumKm;
+              const frac = pKm > prevKm ? (localLimit - prevKm) / (pKm - prevKm) : 0;
+              screenPts.push(worldToScreen(lerp(prev.x, p.x, frac), lerp(prev.y, p.y, frac)));
+            }
+            break;
+          }
+        }
+
+        if (screenPts.length >= 2) {
+          targetCtx.save();
+          targetCtx.lineCap = 'round';
+          targetCtx.lineJoin = 'round';
+          targetCtx.beginPath();
+          targetCtx.moveTo(screenPts[0].sx, screenPts[0].sy);
+          for (let k = 1; k < screenPts.length; k++) targetCtx.lineTo(screenPts[k].sx, screenPts[k].sy);
+
+          targetCtx.strokeStyle = trip.color;
+          targetCtx.globalAlpha = 0.14;
+          targetCtx.lineWidth = 18 * scale;
+          targetCtx.stroke();
+
+          targetCtx.globalAlpha = 0.28;
+          targetCtx.lineWidth = 11 * scale;
+          targetCtx.stroke();
+
+          targetCtx.globalAlpha = 0.95;
+          targetCtx.lineWidth = 4.6 * scale;
+          targetCtx.stroke();
+
+          targetCtx.globalAlpha = 0.98;
+          targetCtx.strokeStyle = '#ffffff';
+          targetCtx.lineWidth = 1.8 * scale;
+          targetCtx.stroke();
+          targetCtx.restore();
+        }
+      }
+
+      // 5. Area + City Pin Labels
+      if (state.showAreaPins && visitedPins.size > 0) {
+        drawAreaCityLabels(targetCtx, visitedPins, worldToScreen, W, H, scale);
+      }
+
+      // 6. Animated Leading Beacon
+      if (leadingPoint && state.progress > 0 && state.progress < finaleStart) {
+        const tip = worldToScreen(leadingPoint.x, leadingPoint.y);
+        const color = activeTrip?.color || '#38bdf8';
+        const tMs = pulseTimeMs !== null ? pulseTimeMs : performance.now();
+        const pulse = 0.5 + 0.5 * Math.sin(tMs * 0.01);
+        const sprite = getGlowSprite(color);
+        const size = (38 + pulse * 14) * scale;
+        targetCtx.drawImage(sprite, tip.sx - size / 2, tip.sy - size / 2, size, size);
+      }
+
+      // 7. Vertical 9:16 Glass HUD
+      drawCanvasHUD(targetCtx, W, H, scale, cachedGrads, targetKm, accMins, completedCount, trips.length, activeTrip, activeDateMs, camZoom, isFinale);
+    }
+
+    function drawAreaCityLabels(targetCtx, pinMap, worldToScreen, W, H, scale) {
+      const placed = [];
+      const padX = 14 * scale;
+      const pillH = 32 * scale;
+
+      targetCtx.save();
+      targetCtx.font = `700 ${16 * scale}px Inter, system-ui, sans-serif`;
+      targetCtx.textBaseline = 'middle';
+
+      for (const [label, info] of pinMap.entries()) {
+        const { sx, sy } = worldToScreen(info.x, info.y);
+        if (sx < 28 * scale || sx > W - 28 * scale || sy < 200 * scale || sy > H - 245 * scale) continue;
+
+        const sprite = getGlowSprite(info.color);
+        const pinSize = 23 * scale;
+        targetCtx.drawImage(sprite, sx - pinSize / 2, sy - pinSize / 2, pinSize, pinSize);
+
+        const textW = targetCtx.measureText(label).width;
+        const boxW = Math.min(W * 0.68, textW + padX * 2);
+        const bx = Math.max(14 * scale, Math.min(W - boxW - 14 * scale, sx - boxW / 2));
+        const by = sy - pillH - 12 * scale;
+
+        const collides = placed.some(b =>
+          bx < b.x + b.w + 6 * scale && bx + boxW + 6 * scale > b.x &&
+          by < b.y + b.h + 4 * scale && by + pillH + 4 * scale > b.y
+        );
+        if (collides) continue;
+        placed.push({ x: bx, y: by, w: boxW, h: pillH });
+
+        drawRoundedRect(targetCtx, bx, by, boxW, pillH, 16 * scale);
+        targetCtx.fillStyle = 'rgba(8, 13, 26, 0.80)';
+        targetCtx.fill();
+        targetCtx.strokeStyle = info.color;
+        targetCtx.globalAlpha = 0.78;
+        targetCtx.lineWidth = 1.4 * scale;
+        targetCtx.stroke();
+        targetCtx.globalAlpha = 1;
+
+        targetCtx.fillStyle = '#f8fafc';
+        targetCtx.textAlign = 'center';
+        targetCtx.fillText(label, bx + boxW / 2, by + pillH / 2 + 0.5 * scale, boxW - 14 * scale);
+      }
+      targetCtx.restore();
+    }
+
+    function drawCanvasHUD(targetCtx, W, H, scale, cachedGrads, currentKm, currentMins, completedCount, totalTrips, activeTrip, activeDateMs, camZoom, isFinale) {
+      const pad = 30 * scale;
+
+      const topY = 44 * scale;
+      const topH = 98 * scale;
+      targetCtx.save();
+      drawRoundedRect(targetCtx, pad, topY, W - pad * 2, topH, 24 * scale);
+      targetCtx.fillStyle = 'rgba(8, 13, 26, 0.68)';
+      targetCtx.fill();
+      targetCtx.strokeStyle = 'rgba(255, 255, 255, 0.16)';
+      targetCtx.lineWidth = 1.5 * scale;
+      targetCtx.stroke();
+
+      targetCtx.fillStyle = '#ffffff';
+      targetCtx.font = `800 ${24 * scale}px "Plus Jakarta Sans", Inter, sans-serif`;
+      targetCtx.textAlign = 'center';
+      targetCtx.textBaseline = 'middle';
+      targetCtx.fillText((state.title || '2026 TRAVEL TIMELINE').toUpperCase(), W / 2, topY + 34 * scale);
+
+      const badgeText = isFinale ? 'FULL YEAR RECAP' : formatDateBadge(activeDateMs);
+      targetCtx.font = `700 ${13 * scale}px "JetBrains Mono", monospace`;
+      const bW = targetCtx.measureText(badgeText).width + 26 * scale;
+      const bH = 26 * scale;
+      drawRoundedRect(targetCtx, (W - bW) / 2, topY + 58 * scale, bW, bH, 13 * scale);
+      targetCtx.fillStyle = isFinale ? 'rgba(244, 114, 182, 0.25)' : 'rgba(56, 189, 248, 0.22)';
+      targetCtx.fill();
+      targetCtx.strokeStyle = isFinale ? 'rgba(244, 114, 182, 0.6)' : 'rgba(56, 189, 248, 0.55)';
+      targetCtx.lineWidth = 1.2 * scale;
+      targetCtx.stroke();
+      targetCtx.fillStyle = isFinale ? '#f9a8d4' : '#7dd3fc';
+      targetCtx.fillText(badgeText, W / 2, topY + 58 * scale + bH / 2 + 0.5 * scale);
+      targetCtx.restore();
+
+      if (state.showRoutePill && activeTrip && !isFinale) {
+        targetCtx.save();
+        const modeIcon = activeTrip.mode === 'flight' ? '✈ ' : '🚗 ';
+        const timeTag = ` • ⏱ ${formatDurationMins(activeTrip.durationMins)}`;
+        const routeText = `${modeIcon}${activeTrip.fromLabel} → ${activeTrip.toLabel}${timeTag}`;
+        targetCtx.font = `700 ${13.5 * scale}px Inter, system-ui, sans-serif`;
+        const maxW = W - pad * 2;
+        const rW = Math.min(maxW, targetCtx.measureText(routeText).width + 44 * scale);
+        const rH = 38 * scale;
+        const rX = (W - rW) / 2;
+        const rY = topY + topH + 12 * scale;
+
+        drawRoundedRect(targetCtx, rX, rY, rW, rH, 19 * scale);
+        targetCtx.fillStyle = 'rgba(8, 13, 26, 0.78)';
+        targetCtx.fill();
+        targetCtx.strokeStyle = activeTrip.color;
+        targetCtx.lineWidth = 1.4 * scale;
+        targetCtx.stroke();
+
+        targetCtx.beginPath();
+        targetCtx.arc(rX + 18 * scale, rY + rH / 2, 4.8 * scale, 0, Math.PI * 2);
+        targetCtx.fillStyle = activeTrip.color;
+        targetCtx.fill();
+
+        targetCtx.fillStyle = '#ffffff';
+        targetCtx.textAlign = 'left';
+        targetCtx.textBaseline = 'middle';
+        targetCtx.fillText(routeText, rX + 30 * scale, rY + rH / 2 + 0.5 * scale, rW - 42 * scale);
+        targetCtx.restore();
+      }
+
+      if (camZoom >= 8.8 && !isFinale) {
+        targetCtx.save();
+        const zText = `LOCAL ZOOM • ${camZoom.toFixed(1)}x`;
+        targetCtx.font = `700 ${11.5 * scale}px "JetBrains Mono", monospace`;
+        const zW = targetCtx.measureText(zText).width + 22 * scale;
+        const zH = 24 * scale;
+        const zX = W - pad - zW;
+        const zY = H - 246 * scale;
+        drawRoundedRect(targetCtx, zX, zY, zW, zH, 12 * scale);
+        targetCtx.fillStyle = 'rgba(14, 165, 233, 0.24)';
+        targetCtx.fill();
+        targetCtx.strokeStyle = 'rgba(56, 189, 248, 0.55)';
+        targetCtx.lineWidth = 1.1 * scale;
+        targetCtx.stroke();
+        targetCtx.fillStyle = '#bae6fd';
+        targetCtx.textAlign = 'center';
+        targetCtx.textBaseline = 'middle';
+        targetCtx.fillText(zText, zX + zW / 2, zY + zH / 2 + 0.5 * scale);
+        targetCtx.restore();
+      }
+
+      const botH = 160 * scale;
+      const botY = H - botH - 48 * scale;
+      targetCtx.save();
+      drawRoundedRect(targetCtx, pad, botY, W - pad * 2, botH, 26 * scale);
+      targetCtx.fillStyle = 'rgba(8, 13, 26, 0.74)';
+      targetCtx.fill();
+      targetCtx.strokeStyle = 'rgba(255, 255, 255, 0.16)';
+      targetCtx.lineWidth = 1.5 * scale;
+      targetCtx.stroke();
+
+      targetCtx.textAlign = 'left';
+      targetCtx.textBaseline = 'alphabetic';
+      targetCtx.fillStyle = 'rgba(148, 163, 184, 0.92)';
+      targetCtx.font = `700 ${12 * scale}px Inter, system-ui, sans-serif`;
+      targetCtx.fillText('DISTANCE TRAVELED', pad + 24 * scale, botY + 36 * scale);
+
+      targetCtx.fillStyle = '#ffffff';
+      targetCtx.font = `800 ${44 * scale}px "JetBrains Mono", monospace`;
+      targetCtx.fillText(`${Math.round(currentKm).toLocaleString()} km`, pad + 24 * scale, botY + 88 * scale);
+
+      targetCtx.textAlign = 'right';
+      targetCtx.fillStyle = 'rgba(148, 163, 184, 0.92)';
+      targetCtx.font = `700 ${12 * scale}px Inter, system-ui, sans-serif`;
+      targetCtx.fillText('TRAVEL TIME  ·  TRIPS', W - pad - 24 * scale, botY + 36 * scale);
+
+      const shownTrip = Math.min(totalTrips, state.progress > 0 ? Math.max(1, completedCount + (isFinale ? 0 : 1)) : 0);
+      targetCtx.fillStyle = '#38bdf8';
+      targetCtx.font = `800 ${24 * scale}px "JetBrains Mono", monospace`;
+      targetCtx.fillText(`⏱ ${formatDurationMins(currentMins)} · ${shownTrip}/${totalTrips}`, W - pad - 24 * scale, botY + 84 * scale);
+
+      const barX = pad + 24 * scale;
+      const barY = botY + 120 * scale;
+      const barW = W - pad * 2 - 48 * scale;
+      const barH = 8 * scale;
+      drawRoundedRect(targetCtx, barX, barY, barW, barH, 4 * scale);
+      targetCtx.fillStyle = 'rgba(255, 255, 255, 0.14)';
+      targetCtx.fill();
+
+      if (state.progress > 0) {
+        drawRoundedRect(targetCtx, barX, barY, Math.max(barH, barW * state.progress), barH, 4 * scale);
+        targetCtx.fillStyle = cachedGrads.progressBar;
+        targetCtx.fill();
+      }
+      targetCtx.restore();
+    }
+
+    /*************************************************************************
+     * HIGH-SPEED INTERNAL MP4 RENDERER (40x Tile Preload + Zero-Blank-Frame Sync)
+     *************************************************************************/
+    async function preloadTilesForCameraPath(camPath, W, H) {
+      const needed = new Map();
+      const baseLayer = state.mapStyle === 'dark' ? 'dark' : 'satellite';
+      const layers = state.mapStyle === 'hybrid' ? [baseLayer, 'labels'] : [baseLayer];
+
+      const step = Math.max(1, Math.floor(camPath.length / 45));
+      for (let i = 0; i < camPath.length; i += step) {
+        const cam = camPath[i];
+        const z = Math.max(2, Math.min(15, Math.round(cam.zoom)));
+        const numTiles = Math.pow(2, z);
+        const worldSize = 256 * Math.pow(2, cam.zoom);
+        const tilePx = worldSize / numTiles;
+        const sx0 = Math.floor(cam.x * numTiles - (W / 2) / tilePx) - 1;
+        const sx1 = Math.ceil(cam.x * numTiles + (W / 2) / tilePx) + 1;
+        const sy0 = Math.floor(cam.y * numTiles - (H / 2) / tilePx) - 1;
+        const sy1 = Math.ceil(cam.y * numTiles + (H / 2) / tilePx) + 1;
+
+        for (const layer of layers) {
+          for (let tx = sx0; tx <= sx1; tx++) {
+            for (let ty = sy0; ty <= sy1; ty++) {
+              if (ty < 0 || ty >= numTiles) continue;
+              const wx = ((tx % numTiles) + numTiles) % numTiles;
+              const key = `${layer}/${z}/${wx}/${ty}`;
+              if (!state.tileCache.has(key) || state.tileCache.get(key).status !== 'loaded') {
+                needed.set(key, { layer, z, x: wx, y: ty });
+              }
+            }
+          }
+        }
+      }
+
+      const list = [...needed.values()].slice(0, 320);
+      if (list.length === 0) return;
+
+      els.renderTitle.textContent = 'Preloading Satellite Map Tiles...';
+      els.renderEta.textContent = 'Loading map in background to prevent blank frames';
+      let done = 0;
+
+      const loadOne = ({ layer, z, x, y }) => {
+        const entry = getTile(layer, z, x, y);
+        if (!entry || entry.status !== 'loading') {
+          done++;
+          return Promise.resolve();
+        }
+        return Promise.race([
+          entry.promise,
+          new Promise(r => setTimeout(r, 2400))
+        ]).then(() => {
+          done++;
+          const pct = Math.round((done / list.length) * 100);
+          els.renderDetail.textContent = `${done} / ${list.length} tiles (${pct}%)`;
+          els.renderBar.style.width = `${pct}%`;
+        });
+      };
+
+      for (let i = 0; i < list.length; i += 40) {
+        if (state.cancelExport) return;
+        await Promise.all(list.slice(i, i + 40).map(loadOne));
+      }
+    }
+
+    async function runWebCodecsPass(mp4MuxerMod, camPath, fps, W, H, accelMode) {
+      const { Muxer, ArrayBufferTarget } = mp4MuxerMod;
+      const totalFrames = camPath.length;
+      const bitrate = W >= 1080 ? 12_000_000 : 8_000_000;
+      const codecCandidates = [
+        'avc1.64002a',
+        'avc1.4d002a',
+        'avc1.640032',
+        'avc1.42002a',
+        'avc1.640028',
+        'avc1.42001f'
+      ];
+
+      let chosenConfig = null;
+      for (const c of codecCandidates) {
+        const cfg = {
+          codec: c,
+          width: W,
+          height: H,
+          bitrate,
+          framerate: fps,
+          hardwareAcceleration: accelMode,
+          avc: { format: 'avc' }
+        };
+        try {
+          const sup = await VideoEncoder.isConfigSupported(cfg);
+          if (sup.supported) {
+            chosenConfig = cfg;
+            break;
+          }
+        } catch { /* try next codec */ }
+      }
+
+      if (!chosenConfig) {
+        throw new Error(`No supported H.264 profile for ${accelMode}`);
+      }
+
+      const target = new ArrayBufferTarget();
+      const muxer = new Muxer({
+        target,
+        video: { codec: 'avc', width: W, height: H },
+        fastStart: 'in-memory'
+      });
+
+      let encoderError = null;
+      const encoder = new VideoEncoder({
+        output: (chunk, meta) => muxer.addVideoChunk(chunk, meta),
+        error: err => { encoderError = err; }
+      });
+
+      const exportCanvas = (typeof OffscreenCanvas !== 'undefined')
+        ? new OffscreenCanvas(W, H)
+        : Object.assign(document.createElement('canvas'), { width: W, height: H });
+      const exportCtx = exportCanvas.getContext('2d', { alpha: false, desynchronized: true });
+
+      try {
+        encoder.configure(chosenConfig);
+
+        const modeLabel = accelMode === 'prefer-hardware' ? 'HW H.264' : 'SW H.264';
+        els.renderTitle.textContent = `Rendering ${fps} FPS MP4 (${modeLabel})...`;
+        const startWall = performance.now();
+        const frameDurUs = Math.round(1_000_000 / fps);
+
+        for (let frame = 0; frame < totalFrames; frame++) {
+          if (state.cancelExport) return null;
+          if (encoderError) throw encoderError;
+          if (encoder.state !== 'configured') throw new Error('VideoEncoder closed unexpectedly.');
+
+          await ensureTilesLoadedForCam(camPath[frame], W, H);
+          if (state.cancelExport) return null;
+
+          while (encoder.encodeQueueSize >= 8 && !state.cancelExport && !encoderError && encoder.state === 'configured') {
+            await new Promise(resolve => {
+              let done = false;
+              const finish = () => { if (!done) { done = true; resolve(); } };
+              encoder.ondequeue = finish;
+              setTimeout(finish, 12);
+            });
+          }
+
+          if (state.cancelExport) return null;
+          if (encoderError) throw encoderError;
+
+          state.progress = frame / Math.max(1, totalFrames - 1);
+          const timestampUs = frame * frameDurUs;
+          renderFrame(1 / fps, camPath[frame], (frame / fps) * 1000, exportCtx, W, H);
+
+          const vf = new VideoFrame(exportCanvas, { timestamp: timestampUs, duration: frameDurUs });
+          try {
+            encoder.encode(vf, { keyFrame: frame % (fps * 2) === 0 });
+          } finally {
+            vf.close();
+          }
+
+          if ((frame % 12 === 0 || frame === totalFrames - 1) && !els.stageBody.classList.contains('hidden')) {
+            ctx.drawImage(exportCanvas, 0, 0, W, H);
+          }
+
+          if (frame % 8 === 0 || frame === totalFrames - 1) {
+            const pct = Math.round(((frame + 1) / totalFrames) * 100);
+            const elapsedSec = (performance.now() - startWall) / 1000;
+            const fpsActual = (frame + 1) / Math.max(0.1, elapsedSec);
+            const etaSec = Math.max(0, Math.round((totalFrames - frame - 1) / Math.max(1, fpsActual)));
+            els.renderDetail.textContent = `Frame ${frame + 1} / ${totalFrames} (${pct}%)`;
+            els.renderBar.style.width = `${pct}%`;
+            els.renderEta.textContent = `ETA ~${etaSec}s · ${Math.round(fpsActual)} render fps · ${modeLabel}`;
+            await new Promise(r => setTimeout(r, 0));
+          }
+        }
+
+        if (state.cancelExport) return null;
+        if (encoderError) throw encoderError;
+
+        els.renderTitle.textContent = 'Finalizing & Downloading MP4...';
+        await encoder.flush();
+        if (encoderError) throw encoderError;
+
+        encoder.close();
+        muxer.finalize();
+        return new Blob([target.buffer], { type: 'video/mp4' });
+      } finally {
+        if (encoder.state !== 'closed') {
+          try { encoder.close(); } catch { /* ignore */ }
+        }
+      }
+    }
+
+    async function exportInternalMP4() {
+      if (state.filteredTrips.length === 0) {
+        showToast('Enable at least one trip before exporting.', 'error');
+        return;
+      }
+
+      const savedProgress = state.progress;
+      state.isPlaying = false;
+      state.isExporting = true;
+      state.cancelExport = false;
+      els.exportVideoBtn.disabled = true;
+      els.renderOverlay.classList.remove('hidden');
+      els.renderBar.style.width = '0%';
+      els.renderEta.textContent = '';
+
+      refreshEffectiveTripCache();
+      const W = els.canvas.width;
+      const H = els.canvas.height;
+      const fps = state.fps;
+      const totalFrames = Math.round(state.durationSec * fps);
+      const camPath = buildDeterministicCameraPath(totalFrames, fps, W, H);
+
+      try {
+        await preloadTilesForCameraPath(camPath, W, H);
+        if (state.cancelExport) {
+          showToast('Render cancelled.', 'info');
+          return;
+        }
+
+        const hasWebCodecs = typeof VideoEncoder !== 'undefined' && typeof VideoFrame !== 'undefined';
+        if (!hasWebCodecs) {
+          showToast('WebCodecs unavailable in this browser. Falling back to MediaRecorder.', 'info');
+          await fallbackMediaRecorderExport(camPath, fps, W, H);
+          return;
+        }
+
+        els.renderTitle.textContent = 'Preparing MP4 Muxer...';
+        const mp4MuxerMod = await getMp4Muxer();
+
+        let mp4Blob = null;
+        try {
+          mp4Blob = await runWebCodecsPass(mp4MuxerMod, camPath, fps, W, H, 'prefer-hardware');
+        } catch (hwErr) {
+          if (state.cancelExport) return;
+          console.warn('Hardware WebCodecs failed, retrying in software mode:', hwErr);
+          els.renderTitle.textContent = 'Retrying with Software H.264...';
+          els.renderBar.style.width = '0%';
+          mp4Blob = await runWebCodecsPass(mp4MuxerMod, camPath, fps, W, H, 'prefer-software');
+        }
+
+        if (state.cancelExport || !mp4Blob) {
+          if (state.cancelExport) showToast('Render cancelled.', 'info');
+          return;
+        }
+
+        const url = URL.createObjectURL(mp4Blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = `travel-timeline-ultra-${W}x${H}-${fps}fps.mp4`;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 6000);
+        showToast(`Rendered & downloaded buttery-smooth ${fps} FPS MP4!`, 'success');
+      } catch (err) {
+        console.error(err);
+        if (!state.cancelExport) {
+          showToast(`WebCodecs MP4 error (${err.message}). Using fallback recorder.`, 'error');
+          await fallbackMediaRecorderExport(camPath, fps, W, H);
+        }
+      } finally {
+        state.isExporting = false;
+        state.cancelExport = false;
+        state.progress = savedProgress;
+        els.exportVideoBtn.disabled = false;
+        els.renderOverlay.classList.add('hidden');
+        updatePlaybackUI();
+        renderFrame();
+      }
+    }
+
+    async function fallbackMediaRecorderExport(camPath, fps, W, H) {
+      try {
+        const stream = els.canvas.captureStream(30);
+        const mime = ['video/webm;codecs=vp9', 'video/webm'].find(m => MediaRecorder.isTypeSupported(m)) || 'video/webm';
+        const rec = new MediaRecorder(stream, { mimeType: mime, videoBitsPerSecond: 8_000_000 });
+        const chunks = [];
+        rec.ondataavailable = e => { if (e.data.size > 0) chunks.push(e.data); };
+        const done = new Promise(resolve => { rec.onstop = resolve; });
+        rec.start(200);
+
+        els.renderTitle.textContent = 'Exporting Fallback WebM...';
+        const step = Math.max(1, Math.round(fps / 30));
+        const totalSteps = Math.ceil(camPath.length / step);
+        const startWall = performance.now();
+        let count = 0;
+
+        for (let i = 0; i < camPath.length; i += step) {
+          if (state.cancelExport) {
+            rec.stop();
+            await done;
+            showToast('Render cancelled.', 'info');
+            return;
+          }
+          await ensureTilesLoadedForCam(camPath[i], W, H);
+          state.progress = i / Math.max(1, camPath.length - 1);
+          renderFrame(1 / 30, camPath[i], (i / fps) * 1000, ctx, W, H);
+          count++;
+          const pct = Math.round((count / totalSteps) * 100);
+          const elapsed = (performance.now() - startWall) / 1000;
+          const rate = count / Math.max(0.1, elapsed);
+          const eta = Math.max(0, Math.round((totalSteps - count) / Math.max(1, rate)));
+          els.renderDetail.textContent = `Frame ${count} / ${totalSteps} (${pct}%)`;
+          els.renderBar.style.width = `${pct}%`;
+          els.renderEta.textContent = `ETA ~${eta}s · WebM fallback`;
+          await new Promise(r => setTimeout(r, 33));
+        }
+
+        rec.stop();
+        await done;
+        const blob = new Blob(chunks, { type: mime });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'travel-timeline-ultra-fallback.webm';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 5000);
+        showToast('Exported fallback WebM video!', 'success');
+      } catch (e) {
+        showToast(`Export failed: ${e.message}`, 'error');
+      }
+    }
+
+    /*************************************************************************
+     * PLAYBACK LOOP, UNIFIED TAB SWITCHER & UI EVENT LISTENERS
+     *************************************************************************/
+    function updatePlaybackUI() {
+      const pctStr = `${Math.round(state.progress * 100)}%`;
+      const curTime = formatTimeMMSS(state.progress * state.durationSec);
+      const totTime = formatTimeMMSS(state.durationSec);
+
+      els.scrubber.value = Math.round(state.progress * 1000);
+      els.timeCurrent.textContent = curTime;
+      els.timeTotal.textContent = totTime;
+      els.progressPct.textContent = pctStr;
+      els.playIcon.classList.toggle('hidden', state.isPlaying);
+      els.pauseIcon.classList.toggle('hidden', !state.isPlaying);
+      els.playPauseLabel.textContent = state.isPlaying ? 'Pause Preview' : (state.progress >= 1 ? 'Replay Reel' : 'Play Reel Preview');
+
+      els.mobileMiniPlayLabel.textContent = state.isPlaying ? 'Pause' : (state.progress >= 1 ? 'Replay' : 'Play');
+      els.mobileMiniTime.textContent = `${curTime} / ${totTime}`;
+      els.mobileMiniPct.textContent = pctStr;
+    }
+
+    function animationLoop(now) {
+      if (!state.lastFrameTime) state.lastFrameTime = now;
+      const dtSec = Math.min(0.1, (now - state.lastFrameTime) / 1000);
+      state.lastFrameTime = now;
+
+      if (state.isPlaying && !state.isExporting) {
+        state.progress += dtSec / state.durationSec;
+        if (state.progress >= 1) {
+          state.progress = 1;
+          state.isPlaying = false;
+        }
+        updatePlaybackUI();
+        renderFrame(dtSec);
+      }
+      requestAnimationFrame(animationLoop);
+    }
+
+    function switchTab(tabName) {
+      document.querySelectorAll('.tab-btn, .mobile-nav-btn').forEach(b => {
+        b.setAttribute('aria-selected', b.dataset.tab === tabName ? 'true' : 'false');
+      });
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('hidden'));
+      const target = document.getElementById(`tab-${tabName}`);
+      if (target) target.classList.remove('hidden');
+    }
+
+    document.querySelectorAll('.tab-btn, .mobile-nav-btn').forEach(btn => {
+      btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+    });
+    document.querySelectorAll('[data-jump-tab]').forEach(btn => {
+      btn.addEventListener('click', () => switchTab(btn.dataset.jumpTab));
+    });
+
+    els.mobilePreviewToggle.addEventListener('click', () => {
+      const hidden = els.stageBody.classList.toggle('hidden');
+      els.mobileMiniBar.classList.toggle('hidden', !hidden);
+      els.mobilePreviewToggle.textContent = hidden ? 'Show Stage' : 'Hide Stage';
+    });
+    els.mobileMiniPlayBtn.addEventListener('click', () => els.playPauseBtn.click());
+
+    document.addEventListener('keydown', e => {
+      const tag = document.activeElement?.tagName;
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || state.isExporting) return;
+      if (e.code === 'Space') {
+        e.preventDefault();
+        els.playPauseBtn.click();
+      } else if (e.key === 'r' || e.key === 'R') {
+        e.preventDefault();
+        els.restartBtn.click();
+      }
+    });
+
+    function handleFile(file) {
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = e => {
+        try {
+          const trips = parseGoogleTimelineJSON(JSON.parse(e.target.result));
+          if (trips.length === 0) {
+            showToast('Parsed file, but no trips over 0.4 km were found.', 'error');
+            return;
+          }
+          state.allTrips = trips;
+          els.fileStatusBadge.textContent = `✓ ${file.name.slice(0, 20)}`;
+          els.fileStatusBadge.className = 'text-[11px] font-semibold px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25 shrink-0';
+          populateYearDropdown();
+          state.progress = 0;
+          state.isPlaying = false;
+          resetEnrichmentButtons();
+          applyFiltersAndReset();
+          updatePlaybackUI();
+          els.postUploadSteps.classList.remove('hidden');
+          setTimeout(() => {
+            els.postUploadSteps.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          }, 80);
+          showToast(`Loaded ${trips.length} trips! Auto-rendering highways & real place names...`, 'success');
+          autoEnrichUploadedTrips();
+        } catch (err) {
+          showToast(`Parse error: ${err.message}`, 'error');
+        }
+      };
+      reader.readAsText(file);
+    }
+
+    ['dragenter', 'dragover'].forEach(evt => els.dropZone.addEventListener(evt, e => {
+      e.preventDefault();
+      els.dropZone.classList.add('border-sky-500', 'bg-sky-500/10');
+    }));
+    ['dragleave', 'drop'].forEach(evt => els.dropZone.addEventListener(evt, e => {
+      e.preventDefault();
+      els.dropZone.classList.remove('border-sky-500', 'bg-sky-500/10');
+    }));
+    els.dropZone.addEventListener('drop', e => { if (e.dataTransfer.files?.[0]) handleFile(e.dataTransfer.files[0]); });
+    els.fileInput.addEventListener('change', e => { if (e.target.files?.[0]) handleFile(e.target.files[0]); e.target.value = ''; });
+    els.goToExportBtn.addEventListener('click', () => {
+      switchTab('export');
+      document.getElementById('tab-export')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+
+    els.yearSelect.addEventListener('change', e => {
+      state.yearFilter = e.target.value;
+      resetEnrichmentButtons();
+      applyFiltersAndReset();
+    });
+    els.minDistSlider.addEventListener('input', e => {
+      state.minDistKm = Number(e.target.value);
+      els.minDistVal.textContent = `${state.minDistKm} km`;
+      resetEnrichmentButtons();
+      applyFiltersAndReset();
+    });
+    els.privacyTrimToggle.addEventListener('change', e => {
+      state.privacyTrim = e.target.checked;
+      applyFiltersAndReset();
+    });
+    els.fetchOsrmBtn.addEventListener('click', () => fetchRealRoadRoutesOSRM(false, state.enrichmentRunId));
+    els.resolveAreasBtn.addEventListener('click', () => resolveRealAreaNamesOSM(false, state.enrichmentRunId));
+    els.selectAllTripsBtn.addEventListener('click', () => { state.allTrips.forEach(t => t.enabled = true); applyFiltersAndReset(); });
+    els.selectNoneTripsBtn.addEventListener('click', () => { state.allTrips.forEach(t => t.enabled = false); applyFiltersAndReset(); });
+
+    els.mapStyleSelect.addEventListener('change', e => {
+      state.mapStyle = e.target.value;
+      preloadBaseMapInBackground();
+      renderFrame();
+    });
+    els.cameraModeSelect.addEventListener('change', e => { state.cameraMode = e.target.value; state.camInitialized = false; renderFrame(); });
+    els.titleInput.addEventListener('input', e => { state.title = e.target.value; renderFrame(); });
+    els.toggleAreaPins.addEventListener('change', e => { state.showAreaPins = e.target.checked; renderFrame(); });
+    els.toggleRoutePill.addEventListener('change', e => { state.showRoutePill = e.target.checked; renderFrame(); });
+
+    els.resSelect.addEventListener('change', e => {
+      const res = Number(e.target.value);
+      state.resolution = res;
+      els.canvas.width = res;
+      els.canvas.height = res === 1080 ? 1920 : 1280;
+      state.camInitialized = false;
+      renderFrame();
+    });
+    els.fpsSelect.addEventListener('change', e => { state.fps = Number(e.target.value); });
+    els.durSelect.addEventListener('change', e => { state.durationSec = Number(e.target.value); updatePlaybackUI(); });
+
+    els.clearCacheBtn.addEventListener('click', () => {
+      state.osrmCache.clear();
+      state.geocodeCache.clear();
+      safeStorageRemove(STORAGE_KEYS.osrm);
+      safeStorageRemove(STORAGE_KEYS.geo);
+      updateCacheUI();
+      showToast('Cleared cached OSRM routes and geocoded places.', 'info');
+    });
+    els.cloudRenderUrlInput.addEventListener('change', e => {
+      safeStorageSet(STORAGE_KEYS.cloudUrl, e.target.value.trim());
+    });
+
+    els.playPauseBtn.addEventListener('click', () => {
+      if (state.progress >= 1) { state.progress = 0; state.camInitialized = false; }
+      state.isPlaying = !state.isPlaying;
+      updatePlaybackUI();
+    });
+    els.restartBtn.addEventListener('click', () => {
+      state.progress = 0;
+      state.camInitialized = false;
+      state.isPlaying = true;
+      updatePlaybackUI();
+      renderFrame();
+    });
+    els.scrubber.addEventListener('input', e => {
+      state.progress = Number(e.target.value) / 1000;
+      updatePlaybackUI();
+      renderFrame(0.25);
+    });
+    els.snapshotBtn.addEventListener('click', () => {
+      try {
+        const a = document.createElement('a');
+        a.href = els.canvas.toDataURL('image/png');
+        a.download = 'travel-timeline-ultra-9x16.png';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        showToast('Saved 9:16 PNG snapshot!', 'success');
+      } catch {
+        showToast('Snapshot failed due to browser canvas security.', 'error');
+      }
+    });
+    els.exportVideoBtn.addEventListener('click', exportInternalMP4);
+    els.cancelRenderBtn.addEventListener('click', () => { state.cancelExport = true; });
+    els.themeToggle.addEventListener('click', () => document.documentElement.classList.toggle('dark'));
+
+    function init() {
+      const hasWC = typeof VideoEncoder !== 'undefined' && typeof VideoFrame !== 'undefined';
+      els.engineBadge.textContent = hasWC ? 'WebCodecs MP4 Ready' : 'Fallback WebM Mode';
+      els.encoderModeBadge.textContent = hasWC ? 'Auto HW/SW H.264' : 'WebM Fallback';
+      els.cloudRenderUrlInput.value = safeStorageGet(STORAGE_KEYS.cloudUrl, '') || '';
+      updateCacheUI();
+      loadDemoTrips();
+      state.progress = 0.06;
+      updatePlaybackUI();
+      renderFrame();
+      requestAnimationFrame(animationLoop);
+
+      // Background pre-warm of mp4-muxer for instant export start
+      if (hasWC) setTimeout(() => { getMp4Muxer().catch(() => {}); }, 800);
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', init);
+    } else {
+      init();
+    }
+  </script>
+</body>
+</html>
